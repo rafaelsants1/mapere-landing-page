@@ -1,0 +1,427 @@
+{
+  "origem": "narracao-take-a.mp3 e narracao-take-a.palavras.json (ElevenLabs), com as pausas de montar-narracao.mjs",
+  "take": "a",
+  "duracao": 22.9,
+  "fala": {
+    "ini": 0.2,
+    "fim": 21.9
+  },
+  "frases": [
+    {
+      "texto": "Bateria no fim, e a recarga parou sozinha.",
+      "ini": 0.2,
+      "fim": 2.775,
+      "naTake": [
+        0.025,
+        2.6
+      ],
+      "pausaDepois": 0.15,
+      "pausaNaTake": 0.125
+    },
+    {
+      "texto": "Três coisas pra conferir antes de trocar de carregador.",
+      "ini": 2.925,
+      "fim": 5.46,
+      "naTake": [
+        2.725,
+        5.26
+      ],
+      "pausaDepois": 0.5,
+      "pausaNaTake": 0.385
+    },
+    {
+      "texto": "Um: o app.",
+      "ini": 5.96,
+      "fim": 6.915,
+      "naTake": [
+        5.645,
+        6.6
+      ],
+      "pausaDepois": 0.2,
+      "pausaNaTake": 0.2
+    },
+    {
+      "texto": "Se você marcou um valor, ela para quando chega nele.",
+      "ini": 7.115,
+      "fim": 9.645,
+      "naTake": [
+        6.8,
+        9.33
+      ],
+      "pausaDepois": 0.5,
+      "pausaNaTake": 0.23
+    },
+    {
+      "texto": "Dois: o carro.",
+      "ini": 10.145,
+      "fim": 11.255,
+      "naTake": [
+        9.56,
+        10.67
+      ],
+      "pausaDepois": 0.185,
+      "pausaNaTake": 0.185
+    },
+    {
+      "texto": "Se tem limite de carga, ela para quando chega nele.",
+      "ini": 11.44,
+      "fim": 14.04,
+      "naTake": [
+        10.855,
+        13.455
+      ],
+      "pausaDepois": 0.5,
+      "pausaNaTake": 0.23
+    },
+    {
+      "texto": "Três: o carro e o carregador perderam a conversa.",
+      "ini": 14.54,
+      "fim": 17.49,
+      "naTake": [
+        13.685,
+        16.635
+      ],
+      "pausaDepois": 0.215,
+      "pausaNaTake": 0.215
+    },
+    {
+      "texto": "Tira, espera e encaixa de novo.",
+      "ini": 17.705,
+      "fim": 19.72,
+      "naTake": [
+        16.85,
+        18.865
+      ],
+      "pausaDepois": 0.7,
+      "pausaNaTake": 0.25
+    },
+    {
+      "texto": "Siga pra acompanhar a construção.",
+      "ini": 20.42,
+      "fim": 21.9,
+      "naTake": [
+        19.115,
+        20.595
+      ],
+      "pausaDepois": null,
+      "pausaNaTake": null
+    }
+  ],
+  "palavras": [
+    {
+      "texto": "Bateria",
+      "ini": 0.2,
+      "fim": 0.575
+    },
+    {
+      "texto": "no",
+      "ini": 0.655,
+      "fim": 0.735
+    },
+    {
+      "texto": "fim,",
+      "ini": 0.775,
+      "fim": 1.095
+    },
+    {
+      "texto": "e",
+      "ini": 1.215,
+      "fim": 1.295
+    },
+    {
+      "texto": "a",
+      "ini": 1.335,
+      "fim": 1.375
+    },
+    {
+      "texto": "recarga",
+      "ini": 1.455,
+      "fim": 1.695
+    },
+    {
+      "texto": "parou",
+      "ini": 1.775,
+      "fim": 1.935
+    },
+    {
+      "texto": "sozinha.",
+      "ini": 2.055,
+      "fim": 2.775
+    },
+    {
+      "texto": "Três",
+      "ini": 2.925,
+      "fim": 3.16
+    },
+    {
+      "texto": "coisas",
+      "ini": 3.24,
+      "fim": 3.48
+    },
+    {
+      "texto": "pra",
+      "ini": 3.56,
+      "fim": 3.64
+    },
+    {
+      "texto": "conferir",
+      "ini": 3.72,
+      "fim": 4.12
+    },
+    {
+      "texto": "antes",
+      "ini": 4.28,
+      "fim": 4.44
+    },
+    {
+      "texto": "de",
+      "ini": 4.48,
+      "fim": 4.52
+    },
+    {
+      "texto": "trocar",
+      "ini": 4.6,
+      "fim": 4.84
+    },
+    {
+      "texto": "de",
+      "ini": 4.88,
+      "fim": 4.92
+    },
+    {
+      "texto": "carregador.",
+      "ini": 5,
+      "fim": 5.46
+    },
+    {
+      "texto": "Um:",
+      "ini": 5.96,
+      "fim": 6.475
+    },
+    {
+      "texto": "o",
+      "ini": 6.515,
+      "fim": 6.555
+    },
+    {
+      "texto": "app.",
+      "ini": 6.715,
+      "fim": 6.915
+    },
+    {
+      "texto": "Se",
+      "ini": 7.115,
+      "fim": 7.195
+    },
+    {
+      "texto": "você",
+      "ini": 7.235,
+      "fim": 7.435
+    },
+    {
+      "texto": "marcou",
+      "ini": 7.515,
+      "fim": 7.675
+    },
+    {
+      "texto": "um",
+      "ini": 7.715,
+      "fim": 7.755
+    },
+    {
+      "texto": "valor,",
+      "ini": 7.955,
+      "fim": 8.315
+    },
+    {
+      "texto": "ela",
+      "ini": 8.435,
+      "fim": 8.555
+    },
+    {
+      "texto": "para",
+      "ini": 8.635,
+      "fim": 8.875
+    },
+    {
+      "texto": "quando",
+      "ini": 8.915,
+      "fim": 9.115
+    },
+    {
+      "texto": "chega",
+      "ini": 9.155,
+      "fim": 9.355
+    },
+    {
+      "texto": "nele.",
+      "ini": 9.435,
+      "fim": 9.645
+    },
+    {
+      "texto": "Dois:",
+      "ini": 10.145,
+      "fim": 10.745
+    },
+    {
+      "texto": "o",
+      "ini": 10.785,
+      "fim": 10.825
+    },
+    {
+      "texto": "carro.",
+      "ini": 10.905,
+      "fim": 11.255
+    },
+    {
+      "texto": "Se",
+      "ini": 11.44,
+      "fim": 11.545
+    },
+    {
+      "texto": "tem",
+      "ini": 11.625,
+      "fim": 11.705
+    },
+    {
+      "texto": "limite",
+      "ini": 11.785,
+      "fim": 12.025
+    },
+    {
+      "texto": "de",
+      "ini": 12.105,
+      "fim": 12.185
+    },
+    {
+      "texto": "carga,",
+      "ini": 12.225,
+      "fim": 12.665
+    },
+    {
+      "texto": "ela",
+      "ini": 12.825,
+      "fim": 12.985
+    },
+    {
+      "texto": "para",
+      "ini": 13.105,
+      "fim": 13.225
+    },
+    {
+      "texto": "quando",
+      "ini": 13.305,
+      "fim": 13.465
+    },
+    {
+      "texto": "chega",
+      "ini": 13.545,
+      "fim": 13.785
+    },
+    {
+      "texto": "nele.",
+      "ini": 13.825,
+      "fim": 14.04
+    },
+    {
+      "texto": "Três:",
+      "ini": 14.54,
+      "fim": 15.175
+    },
+    {
+      "texto": "o",
+      "ini": 15.255,
+      "fim": 15.335
+    },
+    {
+      "texto": "carro",
+      "ini": 15.455,
+      "fim": 15.655
+    },
+    {
+      "texto": "e",
+      "ini": 15.695,
+      "fim": 15.735
+    },
+    {
+      "texto": "o",
+      "ini": 15.775,
+      "fim": 15.815
+    },
+    {
+      "texto": "carregador",
+      "ini": 15.855,
+      "fim": 16.375
+    },
+    {
+      "texto": "perderam",
+      "ini": 16.495,
+      "fim": 16.855
+    },
+    {
+      "texto": "a",
+      "ini": 16.895,
+      "fim": 16.935
+    },
+    {
+      "texto": "conversa.",
+      "ini": 17.015,
+      "fim": 17.49
+    },
+    {
+      "texto": "Tira,",
+      "ini": 17.705,
+      "fim": 18.215
+    },
+    {
+      "texto": "espera",
+      "ini": 18.455,
+      "fim": 18.855
+    },
+    {
+      "texto": "e",
+      "ini": 18.895,
+      "fim": 18.935
+    },
+    {
+      "texto": "encaixa",
+      "ini": 19.015,
+      "fim": 19.335
+    },
+    {
+      "texto": "de",
+      "ini": 19.375,
+      "fim": 19.415
+    },
+    {
+      "texto": "novo.",
+      "ini": 19.495,
+      "fim": 19.72
+    },
+    {
+      "texto": "Siga",
+      "ini": 20.42,
+      "fim": 20.745
+    },
+    {
+      "texto": "pra",
+      "ini": 20.785,
+      "fim": 20.825
+    },
+    {
+      "texto": "acompanhar",
+      "ini": 20.905,
+      "fim": 21.225
+    },
+    {
+      "texto": "a",
+      "ini": 21.265,
+      "fim": 21.305
+    },
+    {
+      "texto": "construção.",
+      "ini": 21.385,
+      "fim": 21.9
+    }
+  ]
+}

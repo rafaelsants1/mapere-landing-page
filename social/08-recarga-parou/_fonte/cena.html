@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Mapere · vídeo 08 · A recarga parou no meio? 3 motivos</title>
+<link rel="stylesheet" href="../../_motor/kit/kit.css">
+<style>
+/* Chip de bateria: o do vídeo 02 e do 03b. */
+#bateria{position:absolute;left:514px;top:846px;display:flex;align-items:center;gap:18px;height:92px;padding:0 28px 0 22px;border-radius:24px;background:var(--grafite);border:2px solid var(--borda-escura)}
+#bateria svg{width:92px;height:48px;display:block}
+#bateria-num{display:block;min-width:112px;font-weight:800;font-size:58px;line-height:1;font-variant-numeric:tabular-nums;color:var(--linho)}
+/* Energia andando no cabo e a "conversa" entre o carro e o carregador. */
+#pulso{fill:none;stroke:var(--brasa);stroke-width:7;stroke-linecap:round;stroke-dasharray:.05 .1}
+#conversa{fill:none;stroke:var(--linho);stroke-width:5;stroke-linecap:round;stroke-dasharray:.025 .045}
+
+/* As três coisas */
+.coisa{position:absolute;top:478px;width:220px;height:190px;border-radius:32px;background:var(--grafite);border:4px solid var(--linho)}
+.coisa .num{position:absolute;left:18px;top:10px;font-family:var(--mono);font-size:32px;line-height:1.1;color:var(--texto-2-escuro)}
+.coisa svg{position:absolute;left:0;top:0;width:212px;height:182px;overflow:visible}
+
+/* Dica 1: celular com um app genérico, sem marca. */
+.fone{position:absolute;left:340px;top:470px;width:400px;height:760px;border-radius:56px;background:var(--grafite);border:6px solid var(--linho)}
+.fone .entalhe{position:absolute;left:150px;top:22px;width:88px;height:14px;border-radius:7px;background:var(--noite)}
+.fone .cabeca{position:absolute;left:0;top:76px;width:388px;text-align:center;font-weight:800;font-size:40px;line-height:1.1}
+.fone .rot{position:absolute;left:0;width:388px;text-align:center;font-family:var(--mono);font-size:28px;line-height:1.1;color:var(--texto-2-escuro)}
+#fone-valor{position:absolute;left:44px;top:212px;width:300px;height:112px;border-radius:24px;border:3px solid var(--linho);background:var(--noite);text-align:center;font-weight:800;font-size:64px;line-height:106px;font-variant-numeric:tabular-nums}
+#fone-trilho{position:absolute;left:44px;top:388px;width:300px;height:22px;border-radius:11px;background:var(--borda-escura);overflow:hidden}
+#fone-enche{position:absolute;left:0;top:0;height:22px;width:0;border-radius:11px;background:var(--brasa)}
+#fone-pago{position:absolute;left:0;top:430px;width:388px;text-align:center;font-family:var(--mono);font-size:32px;line-height:1.1;font-variant-numeric:tabular-nums}
+#fone-fim{position:absolute;left:28px;top:520px;width:332px;height:150px;border-radius:24px;background:var(--noite);border:3px solid var(--linho)}
+#fone-fim b{position:absolute;left:0;top:32px;width:326px;text-align:center;font-weight:800;font-size:33px;line-height:1.1;white-space:nowrap}
+#fone-fim span{position:absolute;left:0;top:82px;white-space:nowrap;width:326px;text-align:center;font-family:var(--mono);font-size:28px;line-height:1.1;color:var(--texto-2-escuro)}
+#toque{position:absolute;left:0;top:0;width:0;height:0}
+#toque span{position:absolute;left:-60px;top:-60px;width:120px;height:120px;border-radius:50%;border:5px solid var(--brasa)}
+
+/* Dica 2: a tela do carro com o limite de carga. */
+#painel{position:absolute;left:220px;top:560px;width:640px;height:440px;border-radius:40px;background:var(--grafite);border:6px solid var(--linho)}
+#painel .rot{position:absolute;left:44px;top:38px;font-family:var(--mono);font-size:30px;line-height:1.1;color:var(--texto-2-escuro);white-space:nowrap}
+#carga-num{position:absolute;left:40px;top:84px;font-weight:800;font-size:110px;line-height:1;font-variant-numeric:tabular-nums}
+#carga-trilho{position:absolute;left:44px;top:240px;width:544px;height:96px;border-radius:24px;border:4px solid var(--linho)}
+#carga-enche{position:absolute;left:8px;top:8px;height:72px;width:0;border-radius:15px;background:var(--linho)}
+#marco{position:absolute;left:475px;top:222px;width:8px;height:132px;border-radius:4px;background:var(--brasa)}
+#marco-rot{position:absolute;left:479px;top:366px;transform:translateX(-50%);font-family:var(--mono);font-size:30px;line-height:1.1;color:var(--brasa);white-space:nowrap}
+
+#nota{position:absolute;left:110px;top:1400px;font-family:var(--mono);font-size:22px;line-height:1.3;color:var(--texto-2-escuro);white-space:nowrap}
+</style>
+</head>
+<body>
+<div id="palco">
+
+  <!-- A estação: carregador, cabo, carro e bateria (gancho e dica 3) -->
+  <div class="cena" id="estacao">
+    <svg class="desenho" viewBox="0 0 1080 1920">
+      <path class="traco" d="M-60 1160H1140"/>
+      <g id="carregador">
+        <rect class="peca" x="120" y="780" width="170" height="380" rx="20"/>
+        <rect id="tela" x="142" y="806" width="126" height="94" rx="10" fill="#17110e" stroke="#F3EDE2" stroke-width="3"/>
+        <g id="raio-tela"></g>
+        <rect id="pare" x="187" y="835" width="36" height="36" rx="6" fill="#F3EDE2"/>
+        <g id="espera" fill="#F3EDE2"><circle cx="181" cy="853" r="7"/><circle cx="205" cy="853" r="7"/><circle cx="229" cy="853" r="7"/></g>
+        <rect class="peca" x="284" y="972" width="22" height="38" rx="6"/>
+      </g>
+      <path class="traco" id="cabo-solto" d="M306 991c24 0 30 40 14 76"/>
+      <path class="traco" id="cabo" pathLength="1" style="stroke-dasharray:1 1" d="M306 991C362 991 350 1062 395 1055"/>
+      <path id="pulso" pathLength="1" d="M306 991C362 991 350 1062 395 1055"/>
+      <path id="conversa" pathLength="1" d="M272 836C360 690 540 700 610 978"/>
+      <path id="xis" class="icone" stroke-width="8" d="M410 718l40 40M450 718l-40 40"/>
+      <g transform="translate(372 938)"><g id="carro"><g transform="scale(1.8)">
+        <path fill="#F3EDE2" stroke="#17110E" stroke-width="4" d="M10 84Q10 62 34 58L86 50Q112 20 150 18L204 18Q236 20 258 50L284 58Q298 62 298 84V96Q298 104 290 104H18Q10 104 10 96Z"/>
+        <path fill="#17110E" d="M100 52Q122 30 150 28H174V52Z M182 28H204Q228 30 246 52H182Z"/>
+        <circle cx="80" cy="100" r="22" fill="#2a211c" stroke="#F3EDE2" stroke-width="5"/>
+        <circle cx="232" cy="100" r="22" fill="#2a211c" stroke="#F3EDE2" stroke-width="5"/>
+        <circle cx="36" cy="66" r="7" fill="#17110E"/>
+      </g></g></g>
+    </svg>
+    <div id="bateria" data-essencial="bateria">
+      <svg viewBox="0 0 92 48" aria-hidden="true">
+        <rect x="2" y="2" width="78" height="44" rx="11" fill="none" stroke="#F3EDE2" stroke-width="4"/>
+        <rect x="84" y="15" width="6" height="18" rx="3" fill="#F3EDE2"/>
+        <rect id="bateria-enche" x="10" y="10" width="3" height="28" rx="1.5" fill="#F3EDE2"/>
+      </svg>
+      <span id="bateria-num">6%</span>
+    </div>
+  </div>
+
+  <!-- As três coisas -->
+  <div class="coisa" id="coisa-1" style="left:160px">
+    <span class="num" data-essencial="número 1">1</span>
+    <svg viewBox="0 0 212 182" aria-hidden="true"><rect class="icone" stroke-width="6" x="80" y="44" width="56" height="104" rx="12"/><path class="icone" stroke-width="6" d="M98 58h20"/></svg>
+  </div>
+  <div class="coisa" id="coisa-2" style="left:430px">
+    <span class="num" data-essencial="número 2">2</span>
+    <svg viewBox="0 0 212 182" aria-hidden="true"><g transform="translate(31 62) scale(.5)">
+      <path fill="#F3EDE2" stroke="#17110E" stroke-width="4" d="M10 84Q10 62 34 58L86 50Q112 20 150 18L204 18Q236 20 258 50L284 58Q298 62 298 84V96Q298 104 290 104H18Q10 104 10 96Z"/>
+      <path fill="#17110E" d="M100 52Q122 30 150 28H174V52Z M182 28H204Q228 30 246 52H182Z"/>
+      <circle cx="80" cy="100" r="22" fill="#2a211c" stroke="#F3EDE2" stroke-width="6"/>
+      <circle cx="232" cy="100" r="22" fill="#2a211c" stroke="#F3EDE2" stroke-width="6"/>
+    </g></svg>
+  </div>
+  <div class="coisa" id="coisa-3" style="left:700px">
+    <span class="num" data-essencial="número 3">3</span>
+    <svg viewBox="0 0 212 182" aria-hidden="true"><g id="plugue-coisa"></g></svg>
+  </div>
+
+  <!-- Dica 1: o valor escolhido no app -->
+  <div class="fone" id="fone">
+    <span class="entalhe"></span>
+    <p class="cabeca" data-essencial="celular: recarga">Recarga</p>
+    <p class="rot" style="top:168px" data-essencial="celular: valor escolhido">valor escolhido</p>
+    <p id="fone-valor" data-essencial="celular: R$ 30,00">R$ 30,00</p>
+    <div id="fone-trilho"><span id="fone-enche"></span></div>
+    <p id="fone-pago" data-essencial="celular: pago">R$ 12,40</p>
+    <div id="fone-fim"><b data-essencial="celular: recarga encerrada">Recarga encerrada</b><span data-essencial="celular: valor atingido">valor atingido</span></div>
+  </div>
+  <div id="toque"><span></span></div>
+
+  <!-- Dica 2: a tela do carro -->
+  <div id="painel">
+    <p class="rot" id="painel-rot" data-essencial="painel: bateria">bateria · carregando</p>
+    <p class="rot" id="painel-rot-fim" data-essencial="painel: concluída">bateria · recarga concluída</p>
+    <p id="carga-num" data-essencial="painel: porcentagem">62%</p>
+    <div id="carga-trilho"><span id="carga-enche"></span></div>
+    <span id="marco"></span>
+    <p id="marco-rot" data-essencial="painel: limite">limite · 80%</p>
+  </div>
+
+  <p id="nota" data-essencial="nota">Tela ilustrativa.</p>
+</div>
+
+<script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+<script src="../../../node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="dados.js"></script>
+<script src="legenda.js"></script>
+<script src="../../_motor/kit/kit.js"></script>
+<script>
+// Estado próprio da cena, lido em desenhar(t).
+const s = {
+  bat: 6, // % no chip de bateria
+  flui: 1, // energia andando no cabo (0 a 1)
+  fala: 0, // quanto a "conversa" já andou (só cresce enquanto os dois conversam)
+  pago: 12.4, // R$ no celular
+  carga: 62, // % na tela do carro
+};
+
+Kit.iniciar({
+  montar(k) {
+    const { tl, m, $, html, icone, entra, sai, etiqueta, fecho, titulo } = k;
+    const FECHO = m.siga - 0.35;
+
+    // ---------- Peças ----------
+    icone('raio', $('#raio-tela'), 181, 829, 48, 2.6);
+    icone('plugue', $('#plugue-coisa'), 58, 43, 96, 2.2);
+    const coisas = ['#coisa-1', '#coisa-2', '#coisa-3'];
+    const cabecas = ['1. O app', '2. O carro', '3. A conversa'].map((texto, i) => {
+      const c = html('p', 'cap-nome', $('#palco'), texto);
+      c.dataset.essencial = `dica ${i + 1}`;
+      return c;
+    });
+    // O "posto" do fecho é a luz do carregador: o ponto que voa até o logo sai dela.
+    const luz = { tela: [205, 853], anel: html('span', '', $('#palco')), cheio: html('span', '', $('#palco')) };
+
+    // ---------- Estado inicial ----------
+    gsap.set(coisas, { autoAlpha: 0, scale: 0.7, y: 20 });
+    gsap.set(cabecas, { autoAlpha: 0, y: 24 });
+    gsap.set(['#fone', '#painel'], { autoAlpha: 0, scale: 0.92 });
+    gsap.set(['#pare', '#espera', '#conversa', '#xis', '#cabo-solto', '#fone-fim', '#toque', '#painel-rot-fim', '#marco', '#marco-rot', '#nota'], { autoAlpha: 0 });
+    gsap.set('#cabo', { strokeDashoffset: 0 });
+    gsap.set('#toque span', { scale: 0.3 });
+
+    // ---------- Linha 1 · gancho: carregando desde o primeiro quadro, e para ----------
+    // A estação chega mais perto devagar; a tela do carregador fica parada, e o fio da etiqueta continua nela.
+    tl.to('#estacao', { scale: 1.06, transformOrigin: '205px 806px', duration: m.L3 - 0.35, ease: 'sine.inOut' }, 0);
+    tl.fromTo(s, { bat: 6 }, { bat: 18, duration: m.parou, ease: 'none' }, 0);
+    tl.to(s, { flui: 0, duration: 0.15 }, m.parou);
+    tl.to('#raio-tela', { autoAlpha: 0, duration: 0.12 }, m.parou);
+    tl.fromTo('#pare', { autoAlpha: 0, scale: 0.4, transformOrigin: '50% 50%' }, { autoAlpha: 1, scale: 1, duration: 0.25, ease: 'back.out(2.4)' }, m.parou + 0.05);
+    tl.to('#bateria', { x: -8, duration: 0.06, yoyo: true, repeat: 5, ease: 'sine.inOut' }, m.sozinha);
+    const etParou = etiqueta('recarga encerrada', [110, 708], [205, 770], [205, 806]).mostra(m.sozinha - 0.05);
+
+    // ---------- Linha 2 · três coisas ----------
+    coisas.forEach((c, i) => entra(c, m.tres + i * 0.12, { y: 0, duration: 0.4 }));
+    // "antes de trocar": as três acendem uma depois da outra.
+    coisas.forEach((c, i) => tl.to(c, { borderColor: '#F0641E', duration: 0.14, yoyo: true, repeat: 1 }, m.trocar + i * 0.18));
+
+    // ---------- Linha 3 · dica 1: o valor escolhido no app ----------
+    const T1 = m.L3;
+    sai(titulo, T1 - 0.38, { y: -16, duration: 0.25 });
+    etParou.some(T1 - 0.4);
+    coisas.forEach((c, i) => sai(c, T1 - 0.38 + i * 0.04, { y: -30, scale: 0.8, duration: 0.25 }));
+    sai('#estacao', T1 - 0.35, { duration: 0.3 });
+    tl.to(cabecas[0], { autoAlpha: 1, y: 0, duration: 0.35, ease: 'entrada' }, T1 + 0.05);
+    entra('#fone', T1, { duration: 0.4 });
+    entra('#nota', T1 + 0.2);
+    // "marcou um valor": o dedo toca o campo do valor.
+    tl.set('#toque', { x: 540, y: 738 }, 0);
+    // set + to: um fromTo desenharia o círculo visível desde o quadro 0.
+    tl.set('#toque', { autoAlpha: 1 }, m.marcou);
+    tl.to('#toque', { autoAlpha: 0, duration: 0.5, ease: 'power2.in' }, m.marcou);
+    tl.to('#toque span', { scale: 1.6, duration: 0.5, ease: 'power2.out' }, m.marcou);
+    tl.to('#fone-valor', { borderColor: '#F0641E', color: '#F0641E', duration: 0.2 }, m.marcou + 0.05);
+    // A recarga anda até o valor e para nele.
+    tl.fromTo('#fone-enche', { width: 124 }, { width: 300, duration: m.chega3 - m.valor, ease: 'none' }, m.valor);
+    tl.fromTo(s, { pago: 12.4 }, { pago: 30, duration: m.chega3 - m.valor, ease: 'none' }, m.valor);
+    tl.set('#fone-enche', { width: 124 }, 0);
+    entra('#fone-fim', m.chega3, { duration: 0.35 });
+    tl.to('#fone-pago', { color: '#F0641E', duration: 0.15 }, m.chega3);
+
+    // ---------- Linha 4 · dica 2: o limite de carga do carro ----------
+    const T2 = m.L4;
+    tl.to(cabecas[0], { autoAlpha: 0, y: -18, duration: 0.2, ease: 'power2.in' }, T2 - 0.35);
+    sai('#fone', T2 - 0.35, { scale: 0.92, duration: 0.3 });
+    tl.to(cabecas[1], { autoAlpha: 1, y: 0, duration: 0.35, ease: 'entrada' }, T2 + 0.05);
+    entra('#painel', T2, { duration: 0.4 });
+    tl.set('#carga-enche', { width: 528 * 0.62 }, 0);
+    tl.fromTo('#marco', { autoAlpha: 0, scaleY: 0, transformOrigin: '50% 100%' }, { autoAlpha: 1, scaleY: 1, duration: 0.3, ease: 'entrada' }, m.limite - 0.05);
+    entra('#marco-rot', m.limite + 0.1);
+    tl.fromTo(s, { carga: 62 }, { carga: 80, duration: m.chega4 - m.carga4, ease: 'none' }, m.carga4);
+    tl.fromTo('#carga-enche', { width: 528 * 0.62 }, { width: 528 * 0.8, duration: m.chega4 - m.carga4, ease: 'none' }, m.carga4);
+    tl.to('#painel-rot', { autoAlpha: 0, duration: 0.15 }, m.chega4);
+    tl.to('#painel-rot-fim', { autoAlpha: 1, duration: 0.2 }, m.chega4 + 0.1);
+    tl.to('#carga-num', { scale: 1.08, transformOrigin: '0% 50%', duration: 0.16, yoyo: true, repeat: 1, ease: 'power2.out' }, m.chega4);
+    tl.to('#marco', { scaleX: 1.6, duration: 0.16, yoyo: true, repeat: 1 }, m.chega4);
+    sai('#nota', m.L4fim);
+
+    // ---------- Linha 5 · dica 3: o carro e o carregador perderam a conversa ----------
+    const T3 = m.L5;
+    tl.to(cabecas[1], { autoAlpha: 0, y: -18, duration: 0.2, ease: 'power2.in' }, T3 - 0.35);
+    sai('#painel', T3 - 0.35, { scale: 0.92, duration: 0.3 });
+    tl.to(cabecas[2], { autoAlpha: 1, y: 0, duration: 0.35, ease: 'entrada' }, T3 + 0.05);
+    entra('#estacao', T3, { duration: 0.35 });
+    // Os dois "conversando": o fio pontilhado anda entre a tela e o carro.
+    tl.fromTo('#conversa', { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.3 }, m.carro5 - 0.1);
+    tl.to('#carro', { y: -10, duration: 0.12, yoyo: true, repeat: 1, ease: 'power2.out' }, m.carro5);
+    tl.to('#tela', { attr: { stroke: '#F0641E' }, duration: 0.12, yoyo: true, repeat: 1 }, m.carregador5);
+    tl.fromTo(s, { fala: 0 }, { fala: 1.2, duration: m.conversa - m.carro5, ease: 'none' }, m.carro5);
+    // "perderam a conversa": o fio para, apaga e ganha um X.
+    tl.to('#conversa', { opacity: 0.35, duration: 0.2 }, m.conversa);
+    tl.fromTo('#xis', { autoAlpha: 0, scale: 0.4, transformOrigin: '50% 50%' }, { autoAlpha: 1, scale: 1, duration: 0.25, ease: 'back.out(2.4)' }, m.conversa + 0.05);
+    // "Tira": o cabo sai.
+    tl.to('#cabo', { strokeDashoffset: 1, duration: 0.25, ease: 'power2.in' }, m.tira);
+    tl.to('#cabo-solto', { autoAlpha: 1, duration: 0.12 }, m.tira + 0.2);
+    // "espera": a tela mostra que está esperando.
+    tl.to('#pare', { autoAlpha: 0, duration: 0.12 }, m.espera - 0.1);
+    tl.to('#espera', { autoAlpha: 1, duration: 0.1 }, m.espera);
+    tl.to('#espera circle', { opacity: 0.25, duration: 0.18, stagger: 0.12, yoyo: true, repeat: 1 }, m.espera + 0.05);
+    // "encaixa de novo": o cabo volta, a conversa volta e a recarga anda.
+    tl.to('#cabo-solto', { autoAlpha: 0, duration: 0.1 }, m.encaixa);
+    tl.to('#cabo', { strokeDashoffset: 0, duration: 0.3, ease: 'power2.out' }, m.encaixa);
+    tl.to('#xis', { autoAlpha: 0, scale: 0.6, duration: 0.15 }, m.encaixa + 0.1);
+    tl.to('#conversa', { opacity: 1, duration: 0.2 }, m.encaixa + 0.1);
+    tl.to(s, { fala: 2.4, duration: FECHO - m.encaixa, ease: 'none' }, m.encaixa + 0.1);
+    tl.to('#espera', { autoAlpha: 0, duration: 0.1 }, m.novo - 0.05);
+    tl.to('#raio-tela', { autoAlpha: 1, duration: 0.15 }, m.novo);
+    tl.to(s, { flui: 1, duration: 0.2 }, m.novo);
+    tl.to(s, { bat: 24, duration: FECHO - m.novo, ease: 'none' }, m.novo);
+    fecho.acende(luz, m.novo + 0.2);
+
+    // ---------- Linha 6 · a luz do carregador vira o ponto do logo ----------
+    tl.to(cabecas[2], { autoAlpha: 0, y: -18, duration: 0.2, ease: 'power2.in' }, FECHO);
+    sai(['#estacao', '#conversa'], FECHO, { duration: 0.35 });
+    fecho.logo(m.siga - 0.3);
+  },
+
+  desenhar(t) {
+    const bat = Math.round(s.bat);
+    document.getElementById('bateria-num').textContent = `${bat}%`;
+    document.getElementById('bateria-enche').setAttribute('width', Math.max(3, (64 * s.bat) / 100).toFixed(2));
+    // A energia anda no cabo; o passo do traço é 0,15 (0,05 + 0,1).
+    const pulso = document.getElementById('pulso');
+    pulso.style.strokeDashoffset = (-(t * 0.6) % 0.15).toFixed(4);
+    pulso.style.opacity = (s.flui * (1 - parseFloat(getComputedStyle(document.getElementById('cabo')).strokeDashoffset || 0))).toFixed(3);
+    // A conversa só anda enquanto os dois se entendem; o passo do traço é 0,07.
+    document.getElementById('conversa').style.strokeDashoffset = (-(s.fala * 0.35) % 0.07).toFixed(4);
+    const pago = s.pago.toFixed(2).replace('.', ',');
+    document.getElementById('fone-pago').textContent = `R$ ${pago}`;
+    document.getElementById('carga-num').textContent = `${Math.round(s.carga)}%`;
+  },
+});
+</script>
+</body>
+</html>

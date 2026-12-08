@@ -1,0 +1,108 @@
+{
+  "_como_ler": "fala: o texto enviado à ElevenLabs. [tom] é marcação do eleven_v4 e não é falada; {0.6} depois de uma frase pede 0,6 s de silêncio antes da próxima (sem {} fica a pausa da própria take). tela: a legenda, em blocos separados por ' | '; {4|quatro} mostra 4 e casa com 'quatro' na voz. Sem tela, a legenda sai da fala em blocos de até 20 letras. marcas: nome -> 'linha:palavra', com #n para a n-ésima vez e :fim para o fim da palavra.",
+  "video": "08",
+  "titulo": [
+    "A recarga parou",
+    "no meio? 3 motivos"
+  ],
+  "saida": "mapere-recarga-parou.mp4",
+  "voz": {
+    "voice_id": "wSbRKUhF0tUmkj9exCud",
+    "nome": "Matheus Alves - Versatile Neutral PT-BR",
+    "modelo": "eleven_v4"
+  },
+  "entrada": 0.2,
+  "sobra": 1,
+  "capitulos": [],
+  "linhas": [
+    {
+      "fala": "[urgent] Bateria no fim, e a recarga parou sozinha. {0.15}",
+      "tela": "Bateria no fim, | e a recarga | parou sozinha."
+    },
+    {
+      "fala": "Três coisas pra conferir antes de trocar de carregador. {0.5}",
+      "tela": "{3|Três} coisas | pra conferir | antes de trocar | de carregador."
+    },
+    {
+      "fala": "[conversational] Um: o app. Se você marcou um valor, ela para quando chega nele. {0.5}",
+      "tela": "Um: o app. | Se você marcou | um valor, ela para | quando chega nele."
+    },
+    {
+      "fala": "Dois: o carro. Se tem limite de carga, ela para quando chega nele. {0.5}",
+      "tela": "Dois: o carro. | Se tem limite | de carga, ela para | quando chega nele."
+    },
+    {
+      "fala": "Três: o carro e o carregador perderam a conversa. Tira, espera e encaixa de novo. {0.7}",
+      "tela": "Três: o carro | e o carregador | perderam a conversa. | Tira, espera | e encaixa de novo."
+    },
+    {
+      "fala": "Siga pra acompanhar a construção.",
+      "tela": "Siga pra acompanhar a construção."
+    }
+  ],
+  "marcas": {
+    "bateria": "1:bateria",
+    "recarga": "1:recarga",
+    "parou": "1:parou",
+    "sozinha": "1:sozinha",
+    "tres": "2:três",
+    "conferir": "2:conferir",
+    "trocar": "2:trocar",
+    "um": "3:um",
+    "app": "3:app",
+    "valor": "3:valor",
+    "chega3": "3:chega",
+    "dois": "4:dois",
+    "carro4": "4:carro",
+    "limite": "4:limite",
+    "chega4": "4:chega",
+    "tres5": "5:três",
+    "conversa": "5:conversa",
+    "tira": "5:tira",
+    "espera": "5:espera",
+    "encaixa": "5:encaixa",
+    "novo": "5:novo",
+    "marcou": "3:marcou",
+    "carga4": "4:carga",
+    "carro5": "5:carro",
+    "carregador5": "5:carregador",
+    "perderam": "5:perderam"
+  },
+  "previa": [
+    {
+      "nome": "1-carregando",
+      "t": "bateria+0.1"
+    },
+    {
+      "nome": "2-parou",
+      "t": "sozinha+0.3"
+    },
+    {
+      "nome": "3-tres",
+      "t": "conferir+0.3"
+    },
+    {
+      "nome": "4-app",
+      "t": "chega3+0.3"
+    },
+    {
+      "nome": "5-limite",
+      "t": "chega4+0.3"
+    },
+    {
+      "nome": "6-cabo",
+      "t": "tira+0.3"
+    },
+    {
+      "nome": "7-volta",
+      "t": "novo+0.3"
+    },
+    {
+      "nome": "8-logo",
+      "t": "fimFala+0.4"
+    }
+  ],
+  "capa": {
+    "t": "sozinha+0.3"
+  }
+}

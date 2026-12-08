@@ -164,6 +164,11 @@ Os comentários do TikTok incluem as respostas da própria conta: o 03b e o 06 t
   | TikTok: % que chega à virada (10,9 s; o gráfico mostra o segundo 10) | 4% | 4% | 20% | 4% | 20% ou mais |
 
   A virada caiu em 10,9 s, e não em ~18 s como no `prompt.md`, porque o ato 1 ficou com 3 clipes de 4 s (a versão B do roteiro).
+- 08 recarga parou (`social/08-recarga-parou/`): primeiro curto do T3, com 22,7 s, aprovado pelo Rafael em 08/12. O T3 começa duas semanas depois do calendário de 25/11; nada foi postado de 26/11 a 08/12. Critério do T3, sem mudança: no TikTok, os curtos com o dobro da conclusão (% até o fim) dos longos, comparados com o longo novo e o 03b (5,7%). Leitura em 72 h no TikTok e em 48 h no Instagram. Também entra na leitura do T2 (% em 6 s ÷ % em 3 s, critério de 60%), porque a marca só aparece no fecho.
+
+  | Vídeo | Teste | Dia e hora | Duração | TikTok: visualizações | % em 1 s | % em 3 s | % em 6 s | Tempo médio | % até o fim | Para Você / perfil / busca | Instagram: visualizações | Tempo médio | Curtidas, envios, salvos, comentários (as duas redes) | Seguidores ganhos |
+  |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+  | 08 recarga parou | T3 (curto) e T2 | a preencher | 22,7 s | | | | | | | | | | | |
 - 04 refeito (`social/04b-4-status-sem-marca/`): estava marcado para sexta, 20/11, às 19h30, e foi ao ar antes, na quarta, 18/11, às 19h50. Critério do T2: dos que estavam no vídeo em 3 s, 60% ou mais continuam em 6 s, no TikTok (% em 6 s dividido por % em 3 s). Base do 04: 36%. No 04b, a linha 2 é mais curta: em 6 s a voz está na pausa antes de "Livre:", e no 04 ainda estava em "status.".
 
 ## Coleta de 25/11
