@@ -1,0 +1,341 @@
+{
+ "origem": "_motor/alinhar.py (pausas + DTW com a voz do Windows)",
+ "words": [
+  {
+   "text": "O",
+   "type": "word",
+   "start": 0.21,
+   "end": 0.29
+  },
+  {
+   "text": "carregador",
+   "type": "word",
+   "start": 0.3,
+   "end": 0.8
+  },
+  {
+   "text": "tá",
+   "type": "word",
+   "start": 0.81,
+   "end": 0.92
+  },
+  {
+   "text": "livre,",
+   "type": "word",
+   "start": 0.93,
+   "end": 1.39
+  },
+  {
+   "text": "mas",
+   "type": "word",
+   "start": 1.4,
+   "end": 1.61
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 1.62,
+   "end": 1.67
+  },
+  {
+   "text": "plugue",
+   "type": "word",
+   "start": 1.68,
+   "end": 1.93
+  },
+  {
+   "text": "não",
+   "type": "word",
+   "start": 1.94,
+   "end": 2.09
+  },
+  {
+   "text": "encaixa.",
+   "type": "word",
+   "start": 2.1,
+   "end": 2.555
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 3.22,
+   "end": 3.26
+  },
+  {
+   "text": "motivo",
+   "type": "word",
+   "start": 3.27,
+   "end": 3.76
+  },
+  {
+   "text": "tá",
+   "type": "word",
+   "start": 3.77,
+   "end": 3.93
+  },
+  {
+   "text": "na",
+   "type": "word",
+   "start": 3.94,
+   "end": 4.05
+  },
+  {
+   "text": "entrada",
+   "type": "word",
+   "start": 4.06,
+   "end": 4.45
+  },
+  {
+   "text": "do",
+   "type": "word",
+   "start": 4.46,
+   "end": 4.54
+  },
+  {
+   "text": "carro.",
+   "type": "word",
+   "start": 4.55,
+   "end": 4.885
+  },
+  {
+   "text": "Muito",
+   "type": "word",
+   "start": 5.56,
+   "end": 5.91
+  },
+  {
+   "text": "híbrido",
+   "type": "word",
+   "start": 5.92,
+   "end": 6.28
+  },
+  {
+   "text": "só",
+   "type": "word",
+   "start": 6.29,
+   "end": 6.49
+  },
+  {
+   "text": "aceita",
+   "type": "word",
+   "start": 6.5,
+   "end": 6.83
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 6.84,
+   "end": 6.88
+  },
+  {
+   "text": "recarga",
+   "type": "word",
+   "start": 6.89,
+   "end": 7.24
+  },
+  {
+   "text": "lenta.",
+   "type": "word",
+   "start": 7.25,
+   "end": 7.625
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 8.34,
+   "end": 8.42
+  },
+  {
+   "text": "plugue",
+   "type": "word",
+   "start": 8.43,
+   "end": 8.7
+  },
+  {
+   "text": "rápido",
+   "type": "word",
+   "start": 8.71,
+   "end": 9.16
+  },
+  {
+   "text": "tem",
+   "type": "word",
+   "start": 9.17,
+   "end": 9.35
+  },
+  {
+   "text": "dois",
+   "type": "word",
+   "start": 9.36,
+   "end": 9.6
+  },
+  {
+   "text": "pinos",
+   "type": "word",
+   "start": 9.61,
+   "end": 9.91
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 9.92,
+   "end": 9.97
+  },
+  {
+   "text": "mais,",
+   "type": "word",
+   "start": 9.98,
+   "end": 10.4
+  },
+  {
+   "text": "embaixo.",
+   "type": "word",
+   "start": 10.41,
+   "end": 10.895
+  },
+  {
+   "text": "Abre",
+   "type": "word",
+   "start": 11.54,
+   "end": 11.73
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 11.74,
+   "end": 11.78
+  },
+  {
+   "text": "tampa",
+   "type": "word",
+   "start": 11.79,
+   "end": 12.09
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 12.1,
+   "end": 12.14
+  },
+  {
+   "text": "olha:",
+   "type": "word",
+   "start": 12.15,
+   "end": 12.455
+  },
+  {
+   "text": "tem",
+   "type": "word",
+   "start": 12.81,
+   "end": 12.9
+  },
+  {
+   "text": "dois",
+   "type": "word",
+   "start": 12.91,
+   "end": 13.13
+  },
+  {
+   "text": "furos",
+   "type": "word",
+   "start": 13.14,
+   "end": 13.44
+  },
+  {
+   "text": "grandes",
+   "type": "word",
+   "start": 13.45,
+   "end": 13.88
+  },
+  {
+   "text": "embaixo?",
+   "type": "word",
+   "start": 13.89,
+   "end": 14.335
+  },
+  {
+   "text": "Aceita",
+   "type": "word",
+   "start": 14.7,
+   "end": 15.1
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 15.11,
+   "end": 15.15
+  },
+  {
+   "text": "rápida.",
+   "type": "word",
+   "start": 15.16,
+   "end": 15.575
+  },
+  {
+   "text": "Não",
+   "type": "word",
+   "start": 16.19,
+   "end": 16.36
+  },
+  {
+   "text": "tem?",
+   "type": "word",
+   "start": 16.37,
+   "end": 16.595
+  },
+  {
+   "text": "Procura",
+   "type": "word",
+   "start": 16.95,
+   "end": 17.19
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 17.2,
+   "end": 17.25
+  },
+  {
+   "text": "carregador",
+   "type": "word",
+   "start": 17.26,
+   "end": 17.74
+  },
+  {
+   "text": "lento.",
+   "type": "word",
+   "start": 17.75,
+   "end": 18.055
+  },
+  {
+   "text": "Siga",
+   "type": "word",
+   "start": 18.75,
+   "end": 19.08
+  },
+  {
+   "text": "pra",
+   "type": "word",
+   "start": 19.09,
+   "end": 19.25
+  },
+  {
+   "text": "acompanhar",
+   "type": "word",
+   "start": 19.26,
+   "end": 19.75
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 19.76,
+   "end": 19.8
+  },
+  {
+   "text": "construção.",
+   "type": "word",
+   "start": 19.81,
+   "end": 20.355
+  }
+ ]
+}

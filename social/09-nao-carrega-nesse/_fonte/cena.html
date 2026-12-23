@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Mapere · vídeo 09 · Por que o plugue não encaixa?</title>
+<link rel="stylesheet" href="../../_motor/kit/kit.css">
+<style>
+#mundo3d{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden}
+#sombra-topo,#sombra-base{position:absolute;left:0;width:1080px;pointer-events:none}
+#sombra-topo{top:0;height:560px;background:linear-gradient(to bottom,rgb(23 17 14/.94) 0,rgb(23 17 14/.8) 60%,rgb(23 17 14/0) 100%)}
+#sombra-base{top:1180px;height:740px;background:linear-gradient(to bottom,rgb(23 17 14/0) 0,rgb(23 17 14/.88) 120px,var(--noite) 100%)}
+.linho{fill:none;stroke:#F3EDE2;stroke-linecap:round;stroke-linejoin:round}
+.corpo{fill:#2a211c;stroke:#F3EDE2;stroke-linejoin:round}
+#livre,#bateria{position:absolute;left:0;top:0}
+#bateria{display:flex;align-items:center;gap:18px;height:92px;padding:0 28px 0 22px;border-radius:24px;background:var(--grafite);border:2px solid var(--borda-escura)}
+#bateria svg{width:92px;height:48px;display:block}
+#bateria-num{min-width:90px;font-weight:800;font-size:58px;line-height:1;font-variant-numeric:tabular-nums}
+.frase{position:absolute;left:110px;top:250px;font-family:var(--titulo);font-weight:800;letter-spacing:-.03em;line-height:1.04;font-size:76px;white-space:nowrap}
+.frase span{display:block}
+.frase .luz{color:var(--brasa)}
+</style>
+</head>
+<body>
+<div id="palco">
+  <svg id="mundo3d" viewBox="0 0 1080 1920">
+    <defs>
+      <radialGradient id="clarao"><stop offset="0" stop-color="#F0641E" stop-opacity=".30"/><stop offset="1" stop-color="#F0641E" stop-opacity="0"/></radialGradient>
+      <radialGradient id="ceu"><stop offset="0" stop-color="#3d2f27"/><stop offset="1" stop-color="#17110E" stop-opacity="0"/></radialGradient>
+      <linearGradient id="lataria" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3b32"/><stop offset=".55" stop-color="#2f2520"/><stop offset="1" stop-color="#211915"/></linearGradient>
+      <radialGradient id="poste-luz"><stop offset="0" stop-color="#F3EDE2" stop-opacity=".22"/><stop offset="1" stop-color="#F3EDE2" stop-opacity="0"/></radialGradient>
+      <radialGradient id="fundo-porta"><stop offset="0" stop-color="#1d1512"/><stop offset="1" stop-color="#0f0a08"/></radialGradient>
+    </defs>
+
+    <g data-prof="0.12"><ellipse cx="560" cy="960" rx="900" ry="620" fill="url(#ceu)"/></g>
+    <g data-prof="0.3" id="longe"></g>
+    <g data-prof="0.55" id="medio"></g>
+
+    <!-- Plano da ação -->
+    <g data-prof="1" id="acao">
+      <path fill="#17110E" d="M-900 1186H2200V2400H-900Z"/><path class="linho" stroke-width="5" d="M-900 1186H2200"/>
+      <g id="poste-rapido">
+        <rect class="corpo" stroke-width="5" x="112" y="690" width="186" height="494" rx="24"/>
+        <rect x="136" y="718" width="138" height="112" rx="12" fill="#17110e" stroke="#F3EDE2" stroke-width="3"/>
+        <g id="raio-rapido"></g><g id="raio-rapido2"></g>
+        <path class="linho" stroke-width="4" d="M150 1090H260M150 1116H260" opacity=".45"/>
+        <rect class="corpo" stroke-width="5" x="290" y="962" width="24" height="46" rx="7"/>
+      </g>
+      <g id="poste-lento">
+        <path class="linho" stroke-width="16" d="M205 1180V1000"/>
+        <rect class="corpo" stroke-width="5" x="124" y="800" width="162" height="216" rx="34"/>
+        <circle cx="205" cy="874" r="42" fill="#17110e" stroke="#F3EDE2" stroke-width="3"/>
+        <g id="raio-lento"></g>
+        <rect class="corpo" stroke-width="5" x="280" y="950" width="22" height="40" rx="7"/>
+      </g>
+
+      <!-- Carro -->
+      <g id="carro">
+        <path id="contorno" fill="url(#lataria)" stroke="#F3EDE2" stroke-width="6" stroke-linejoin="round" d="M566 1120Q548 1112 548 1080L546 968Q548 902 612 880L812 836Q910 722 1030 694L1230 676H1640V1120H868A108 108 0 0 0 652 1120Z"/>
+        <path fill="#17110E" stroke="#F3EDE2" stroke-width="4" stroke-linejoin="round" d="M858 832Q942 740 1036 720L1176 708V832Z"/>
+        <path fill="#17110E" stroke="#F3EDE2" stroke-width="4" stroke-linejoin="round" d="M1200 706L1560 704V832H1200Z"/>
+        <path class="linho" stroke-width="4" opacity=".55" d="M1188 850V1096M836 872Q1010 852 1188 852H1640"/>
+        <path id="farol" fill="#17110E" stroke="#F3EDE2" stroke-width="4" stroke-linejoin="round" d="M553 938Q560 906 606 896Q598 930 553 938Z"/>
+        <g id="roda"><circle cx="760" cy="1098" r="86" fill="#17110e" stroke="#F3EDE2" stroke-width="7"/>
+        <circle cx="760" cy="1098" r="43" class="linho" stroke-width="5"/>
+        <g id="raios-roda" class="linho" stroke-width="4"><path d="M760 1055V1141M723 1076L797 1120M723 1120L797 1076"/></g></g>
+      </g>
+
+      <!-- Entrada do carro, em escala própria: 1 unidade = 0,15 do mundo -->
+      <g transform="translate(662 978) scale(.15)">
+        <g id="porta">
+          <rect id="moldura" x="-262" y="-256" width="524" height="700" rx="190" fill="#17110E" stroke="#F3EDE2" stroke-width="16"/>
+          <g id="baixo">
+            <rect x="-206" y="196" width="412" height="206" rx="103" fill="url(#fundo-porta)" stroke="#F3EDE2" stroke-width="10"/>
+            <g class="furo-grande"><circle cx="-98" cy="299" r="58" fill="#0c0807" stroke="#F3EDE2" stroke-width="10"/><circle cx="-98" cy="299" r="20" fill="#5b4b40"/></g>
+            <g class="furo-grande"><circle cx="98" cy="299" r="58" fill="#0c0807" stroke="#F3EDE2" stroke-width="10"/><circle cx="98" cy="299" r="20" fill="#5b4b40"/></g>
+          </g>
+          <g id="falta" class="linho" stroke-width="8" stroke-dasharray="20 22"><circle cx="-98" cy="299" r="58"/><circle cx="98" cy="299" r="58"/></g>
+          <g id="cima">
+            <path d="M-128 -166H128Q206 -92 206 4A206 206 0 0 1 -206 4Q-206 -92 -128 -166Z" fill="url(#fundo-porta)" stroke="#F3EDE2" stroke-width="10" stroke-linejoin="round"/>
+            <g id="furos"></g>
+          </g>
+          <path id="anel" fill="none" stroke="#F0641E" stroke-width="16" stroke-linejoin="round" pathLength="1" stroke-dasharray="1 1" d="M0 -256H72A190 190 0 0 1 262 -66V254A190 190 0 0 1 72 444H-72A190 190 0 0 1 -262 254V-66A190 190 0 0 1 -72 -256Z"/>
+        </g>
+        <!-- Tampa: gira na borda esquerda -->
+        <g transform="translate(-276 94)"><g id="tampa">
+          <rect x="0" y="-366" width="552" height="732" rx="200" fill="#3a2e27" stroke="#F3EDE2" stroke-width="10"/>
+          <g id="raio-tampa"></g>
+        </g></g>
+        <!-- Plugue rápido, visto de frente (pinos) -->
+        <g transform="translate(560 0)"><g id="face">
+          <path id="face-cabo" class="linho" stroke-width="46" stroke="#F3EDE2" d="M150 380C210 640 330 760 620 900"/>
+          <rect x="-236" y="-206" width="472" height="640" rx="176" fill="#3a2e27" stroke="#F3EDE2" stroke-width="10"/>
+          <path d="M-112 -142H112Q180 -78 180 6A180 180 0 0 1 -180 6Q-180 -78 -112 -142Z" fill="#211915" stroke="#F3EDE2" stroke-width="8" stroke-linejoin="round"/>
+          <g fill="#F3EDE2"><circle cx="-54" cy="-74" r="17"/><circle cx="54" cy="-74" r="17"/><circle cx="0" cy="6" r="25"/></g>
+          <rect x="-186" y="206" width="372" height="186" rx="93" fill="#211915" stroke="#F3EDE2" stroke-width="8"/>
+          <g class="pino"><circle class="brilho" cx="-98" cy="299" r="150" fill="url(#clarao)"/><circle class="miolo-pino" cx="-98" cy="299" r="46" fill="#F3EDE2"/></g>
+          <g class="pino"><circle class="brilho" cx="98" cy="299" r="150" fill="url(#clarao)"/><circle class="miolo-pino" cx="98" cy="299" r="46" fill="#F3EDE2"/></g>
+        </g></g>
+        <!-- Plugue rápido, visto de trás, já encaixando -->
+        <g id="costas">
+          <path class="linho" stroke-width="62" d="M0 330C-20 640 -260 760 -1100 860"/>
+          <path id="luz-costas" fill="none" stroke="#F0641E" stroke-width="26" stroke-linecap="round" pathLength="1" d="M-1100 860C-260 760 -20 640 0 330"/>
+          <rect x="-236" y="-226" width="472" height="660" rx="176" fill="#4a3b32" stroke="#F3EDE2" stroke-width="12"/>
+          <rect x="-150" y="-140" width="300" height="488" rx="130" fill="#33281f" stroke="#F3EDE2" stroke-width="7"/>
+          <g id="raio-costas"></g>
+        </g>
+      </g>
+
+      <!-- Cabo e plugues de lado -->
+      <path id="cabo" class="linho" stroke-width="15" d=""/>
+      <path id="energia" fill="none" stroke="#F0641E" stroke-width="8" stroke-linecap="round" pathLength="1" stroke-dasharray=".05 .1" d=""/>
+      <g id="lado-rapido">
+        <path class="corpo" stroke-width="5" d="M-24 -30H-6Q0 -30 0 -24V0Q0 6 -6 6H-24Z"/>
+        <path class="corpo" stroke-width="5" d="M-24 12H-6Q0 12 0 18V42Q0 48 -6 48H-24Z"/>
+        <path class="corpo" stroke-width="5" d="M-24 -40Q-24 -46 -32 -46H-104Q-142 -46 -142 -10V16Q-142 28 -130 30L-92 36L-84 52Q-80 58 -72 58H-32Q-24 58 -24 52Z"/>
+        <path class="linho" stroke-width="4" opacity=".6" d="M-52 -28V38M-68 -28V34"/>
+      </g>
+      <g id="lado-lento">
+        <path class="corpo" stroke-width="5" d="M-24 -24H-6Q0 -24 0 -18V14Q0 20 -6 20H-24Z"/>
+        <path class="corpo" stroke-width="5" d="M-24 -28Q-24 -34 -32 -34H-96Q-130 -34 -130 -6V8Q-130 30 -100 30H-32Q-24 30 -24 24Z"/>
+        <path class="linho" stroke-width="4" opacity=".6" d="M-52 -18V14M-68 -18V14"/>
+      </g>
+      <g id="batida" style="fill:none;stroke:#F0641E;stroke-width:8;stroke-linecap:round"><path d="M612 912L604 876M642 918L658 886M584 922L562 894M612 1048L604 1082M642 1042L658 1074"/></g>
+    </g>
+    <g data-prof="1.5" id="perto"></g>
+  </svg>
+  <div id="sombra-topo"></div>
+  <div id="sombra-base"></div>
+  <div id="livre"></div>
+  <div id="bateria" data-essencial="bateria">
+    <svg viewBox="0 0 92 48" aria-hidden="true"><rect x="2" y="2" width="78" height="44" rx="11" fill="none" stroke="#F3EDE2" stroke-width="4"/><rect x="84" y="15" width="6" height="18" rx="3" fill="#F3EDE2"/><rect id="bateria-enche" x="10" y="10" width="4" height="28" rx="2" fill="#F3EDE2"/></svg>
+    <span id="bateria-num">6%</span>
+  </div>
+</div>
+
+<script src="../../../node_modules/gsap/dist/gsap.min.js"></script>
+<script src="../../../node_modules/gsap/dist/CustomEase.min.js"></script>
+<script src="dados.js"></script>
+<script src="legenda.js"></script>
+<script src="../../_motor/kit/camera.js"></script>
+<script src="../../_motor/kit/kit.js"></script>
+<script>
+// Estado próprio, lido em desenhar(t).
+const s = { x: 430, y: 978, giro: 0, folga: 1, flui: 0, bat: 6, saida: 0, luzCostas: 0 };
+let cam, camadas, corrente;
+
+Kit.iniciar({
+  montar(k) {
+    const { tl, m, $, svg, html, icone, chip, entra, sai, etiqueta, fecho, titulo } = k;
+    const FECHO = m.siga - 0.3;
+    CustomEase.create('mergulho', 'M0,0 C0.45,0 0.2,1 1,1');
+    CustomEase.create('batida', 'M0,0 C0.5,0 0.9,0.5 1,1');
+    CustomEase.create('assenta', 'M0,0 C0.2,0.75 0.25,1.04 0.55,1.02 0.75,1 0.9,1 1,1');
+    camadas = [...document.querySelectorAll('[data-prof]')];
+
+    // ---------- Cenário: cidade ao longe, postes de luz, primeiro plano ----------
+    const predios = [[-300, 330, 150], [-130, 250, 110], [0, 400, 130], [150, 300, 160], [330, 460, 110], [460, 350, 170], [650, 420, 120], [790, 290, 150], [960, 380, 130], [1110, 270, 180], [1310, 350, 140]];
+    predios.forEach(([x, h, w], i) => {
+      svg('path', { d: `M${x} 1186V${1186 - h}H${x + w}V1186`, class: 'linho', 'stroke-width': 3, opacity: 0.2 }, $('#longe'));
+      for (let j = 0; j < 5; j++) {
+        const a = (i * 7 + j * 3) % 11;
+        svg('rect', { x: x + 20 + (a % 3) * ((w - 50) / 2.4), y: 1186 - h + 28 + j * 44, width: 12, height: 16, rx: 2, fill: '#F3EDE2', opacity: a % 4 === 0 ? 0.42 : 0.12 }, $('#longe'));
+      }
+    });
+    [-160, 420, 1000, 1580].forEach((x) => {
+      svg('path', { d: `M${x} 1186V620Q${x} 584 ${x + 36} 584H${x + 84}`, class: 'linho', 'stroke-width': 5, opacity: 0.3 }, $('#medio'));
+      svg('circle', { cx: x + 92, cy: 592, r: 190, fill: 'url(#poste-luz)' }, $('#medio'));
+      svg('circle', { cx: x + 92, cy: 592, r: 9, fill: '#F3EDE2', opacity: 0.7 }, $('#medio'));
+    });
+    svg('path', { d: 'M-300 1290H1500V1500H-300Z', fill: '#0f0a08', opacity: 0.75 }, $('#perto'));
+
+    icone('raio', $('#raio-rapido'), 146, 746, 56, 2.4);
+    icone('raio', $('#raio-rapido2'), 206, 746, 56, 2.4);
+    icone('raio', $('#raio-lento'), 179, 848, 52, 2.4);
+    icone('raio', $('#raio-tampa'), 166, -110, 220, 1);
+    icone('raio', $('#raio-costas'), -130, -26, 260, 1.7);
+    [[-56, -84, 20], [56, -84, 20], [-112, 4, 31], [0, 4, 31], [112, 4, 31], [-60, 98, 31], [60, 98, 31]].forEach(([x, y, r]) => {
+      svg('circle', { cx: x, cy: y, r, fill: '#0c0807', stroke: '#F3EDE2', 'stroke-width': 8 }, $('#furos'));
+      svg('circle', { cx: x, cy: y, r: r * 0.36, fill: '#5b4b40' }, $('#furos'));
+    });
+    chip($('#livre'), 'livre', 'Livre');
+    corrente = document.getElementById('energia');
+
+    const frase = (linhas, de, ate) => {
+      const f = html('p', 'frase', $('#palco'));
+      f.dataset.essencial = `frase ${linhas[0]}`;
+      const ls = linhas.map((l) => html('span', l.startsWith('*') ? 'luz' : '', f, l.replace('*', '')));
+      gsap.set(f, { autoAlpha: 0 });
+      tl.set(f, { autoAlpha: 1 }, de);
+      tl.fromTo(ls, { opacity: 0, y: 34 }, { opacity: 1, y: 0, duration: 0.42, ease: 'entrada', stagger: 0.08, immediateRender: true }, de);
+      if (ate) tl.to(f, { autoAlpha: 0, y: -18, duration: 0.22, ease: 'power2.in' }, ate);
+    };
+
+    // ---------- Estado inicial ----------
+    gsap.set(['#poste-lento', '#lado-lento', '#baixo', '#falta', '#tampa', '#face', '#costas', '#batida'], { autoAlpha: 0 });
+    gsap.set('#anel', { strokeDashoffset: 1, autoAlpha: 0 });
+    gsap.set('.brilho', { opacity: 0 });
+    gsap.set('#livre > *', { autoAlpha: 0, scale: 0.5, transformOrigin: '0% 100%' });
+
+    // ---------- Câmera ----------
+    const P = (x, y, z) => ({ x: 662 + 0.15 * x, y: 978 + 0.15 * y, s: (z * 0.11) / 0.15 });
+    cam = Camera({ ancora: [540, 900], inicio: { x: 500, y: 905, s: 0.98 } });
+    const T3 = m.L3, T4 = m.L4, T5 = m.L5, T6 = m.L6;
+    const mergulha = m.motivo - 0.1;
+    cam.vai(0, mergulha - 0.02, { x: 552, y: 918, s: 1.1 }, 'sine.inOut');
+    cam.treme(m.nao, 13).treme(m.encaixa + 0.12, 9);
+    cam.vai(mergulha, T3 + 0.15 - mergulha, P(0, 140, 8), 'mergulho');
+    cam.vai(T3 + 0.16, T4 - 0.3 - T3 - 0.16, P(0, 146, 8.7), 'sine.inOut');
+    cam.vai(T4 - 0.28, 0.75, P(315, 135, 6.4), 'mergulho');
+    cam.vai(T4 + 0.48, T5 - 0.35 - T4 - 0.48, P(315, 140, 6.7), 'sine.inOut');
+    cam.vai(T5 - 0.33, 0.7, P(0, 135, 7.8), 'mergulho');
+    cam.vai(m.olha, m.furos - m.olha, P(0, 165, 9), 'power2.inOut');
+    cam.vai(m.aceita5 - 0.1, 0.5, P(0, 135, 7.7), 'power3.out');
+    cam.treme(m.rapida, 8);
+    const abreQuadro = m.procura - 0.12;
+    cam.vai(m.naotem, abreQuadro - m.naotem - 0.02, P(0, 145, 8.1), 'sine.inOut');
+    cam.vai(abreQuadro, m.lento - abreQuadro + 0.05, { x: 540, y: 912, s: 1.06 }, 'mergulho');
+
+    // ---------- 1 · O plugue avança, bate e recua ----------
+    const BATE = 618;
+    tl.fromTo(s, { x: 492, y: 1012, giro: 9 }, { x: 556, y: 986, giro: 2, duration: m.plugue, ease: 'sine.inOut' }, 0);
+    tl.to(s, { x: BATE, y: 978, giro: 0, duration: m.nao - m.plugue, ease: 'batida' }, m.plugue);
+    tl.to(s, { x: BATE - 58, y: 986, giro: 6, duration: 0.17, ease: 'power3.out' }, m.nao);
+    tl.to(s, { x: BATE, y: 978, giro: 0, duration: m.encaixa + 0.12 - m.nao - 0.17, ease: 'batida' }, m.nao + 0.17);
+    tl.to(s, { x: BATE - 96, y: 1006, giro: 11, duration: 0.55, ease: 'power3.out' }, m.encaixa + 0.12);
+    [m.nao, m.encaixa + 0.12].forEach((t) => {
+      tl.set('#batida', { autoAlpha: 1 }, t);
+      tl.to('#batida', { autoAlpha: 0, duration: 0.3, ease: 'power2.in' }, t + 0.08);
+      tl.to('#carro', { x: 5, duration: 0.05, yoyo: true, repeat: 1 }, t);
+    });
+    tl.to('#livre > *', { autoAlpha: 1, scale: 1, duration: 0.42, ease: 'back.out(2)' }, m.livre - 0.05);
+
+    // ---------- 2 · A câmera entra na entrada do carro ----------
+    tl.to(s, { x: 300, duration: 0.8, ease: 'power2.in' }, mergulha + 0.05);
+    tl.to(['#livre', '#bateria'], { autoAlpha: 0, duration: 0.22, ease: 'power2.in' }, mergulha + 0.05);
+    sai(titulo, T3 - 0.38, { y: -16, duration: 0.25 });
+
+    // ---------- 3 · Só a parte de cima: recarga lenta ----------
+    frase(['Só a parte de cima:', '*recarga lenta'], T3 + 0.15, T4 - 0.35);
+    const furos = [...document.querySelectorAll('#furos circle:nth-child(odd)')];
+    furos.forEach((f, i) => tl.to(f, { attr: { stroke: '#F0641E' }, duration: 0.14, yoyo: true, repeat: 1 }, m.aceita + i * 0.05));
+    tl.to('#falta', { autoAlpha: 0.55, duration: 0.3 }, m.lenta);
+
+    // ---------- 4 · O plugue rápido tem dois pinos a mais ----------
+    tl.fromTo('#face', { x: 760, y: 190, rotation: 16, transformOrigin: '50% 50%' }, { x: 0, y: 0, rotation: 0, duration: 0.75, ease: 'assenta' }, T4 - 0.15);
+    tl.set('#face', { autoAlpha: 1 }, T4 - 0.15);
+    frase(['Plugue rápido:', '*2 pinos a mais'], T4 + 0.15, T5 - 0.4);
+    const pinos = [...document.querySelectorAll('.pino')];
+    pinos.forEach((p, i) => {
+      const t = m.dois + i * 0.16;
+      tl.to(p.querySelector('.miolo-pino'), { attr: { fill: '#F0641E', r: 54 }, duration: 0.22, ease: 'back.out(2.5)' }, t);
+      tl.to(p.querySelector('.brilho'), { opacity: 1, duration: 0.3 }, t);
+    });
+    tl.to('#falta', { autoAlpha: 1, attr: { stroke: '#F0641E' }, duration: 0.2 }, m.embaixo4);
+    tl.to('#falta', { opacity: 0.35, duration: 0.18, yoyo: true, repeat: 3 }, m.embaixo4 + 0.2);
+    const e1 = etiqueta('entrada do carro', [139, 1168], null, null).mostra(T4 + 0.3).some(T5 - 0.4);
+    const e2 = etiqueta('plugue rápido', [573, 1168], null, null).mostra(T4 + 0.4).some(T5 - 0.4);
+
+    // ---------- 5 · Abre a tampa: dois furos grandes, aceita a rápida ----------
+    tl.to('#face', { x: 1100, y: 120, rotation: 12, duration: 0.42, ease: 'power3.in' }, T5 - 0.38);
+    tl.set('#face', { autoAlpha: 0 }, T5 + 0.05);
+    gsap.set('#tampa', { scaleX: -0.42, skewY: 9, transformOrigin: '0% 50%' });
+    tl.to('#tampa', { autoAlpha: 1, duration: 0.05 }, T5 - 0.36);
+    tl.to('#tampa', { scaleX: 1, skewY: 0, duration: 0.34, ease: 'power2.inOut' }, T5 - 0.36);
+    tl.set('#baixo', { autoAlpha: 1 }, T5);
+    tl.set('#falta', { autoAlpha: 0 }, T5);
+    tl.to('#tampa', { scaleX: -0.42, skewY: 9, duration: 0.55, ease: 'power3.inOut' }, m.abre + 0.12);
+    frase(['Abra a tampa', 'e olhe embaixo'], T5 + 0.05, m.aceita5 - 0.3);
+    const grandes = [...document.querySelectorAll('.furo-grande')];
+    grandes.forEach((g, i) => {
+      const c = g.querySelector('circle');
+      tl.to(c, { attr: { stroke: '#F0641E', 'stroke-width': 18 }, duration: 0.2 }, m.dois5 + i * 0.16);
+      tl.to(g, { scale: 1.14, transformOrigin: '50% 50%', duration: 0.18, yoyo: true, repeat: 1, ease: 'power2.out' }, m.dois5 + i * 0.16);
+    });
+    tl.to('#tampa', { autoAlpha: 0, duration: 0.2 }, m.aceita5 - 0.25);
+    tl.set('#costas', { autoAlpha: 1 }, m.aceita5 - 0.2);
+    tl.fromTo('#costas', { scale: 2.5, x: -520, y: 640, rotation: -14, transformOrigin: '50% 30%' }, { scale: 1, x: 0, y: 0, rotation: 0, duration: m.rapida - m.aceita5 + 0.2, ease: 'power3.in' }, m.aceita5 - 0.2);
+    tl.to('#raio-costas path', { attr: { stroke: '#F0641E' }, stroke: '#F0641E', duration: 0.12 }, m.rapida);
+    tl.to('#anel', { autoAlpha: 1, duration: 0.05 }, m.rapida);
+    tl.to('#anel', { strokeDashoffset: 0, duration: 0.5, ease: 'power2.out' }, m.rapida);
+    tl.to(s, { luzCostas: 1, duration: 0.2 }, m.rapida);
+    frase(['2 furos grandes:', '*aceita a rápida'], m.aceita5 - 0.02, T6 - 0.3);
+
+    // ---------- 6 · Não tem os furos: carregador lento ----------
+    tl.to('#costas', { scale: 1.9, x: -700, y: 760, rotation: -12, duration: 0.36, ease: 'power3.in' }, T6 - 0.34);
+    tl.set('#costas', { autoAlpha: 0 }, T6 + 0.03);
+    tl.to('#anel', { autoAlpha: 0, duration: 0.2 }, T6 - 0.3);
+    tl.to('#baixo', { y: -150, autoAlpha: 0, duration: 0.32, ease: 'power2.inOut' }, m.naotem);
+    tl.to('#falta', { autoAlpha: 0.9, opacity: 0.9, duration: 0.25 }, m.naotem + 0.15);
+    frase(['Sem os 2 furos:', '*carregador lento'], T6 + 0.05, FECHO);
+    tl.set(['#poste-rapido', '#lado-rapido', '#livre'], { autoAlpha: 0 }, T6);
+    tl.set(['#poste-lento', '#lado-lento'], { autoAlpha: 1 }, T6);
+    tl.set(s, { saida: 1, x: 480, y: 1010, giro: 6 }, T6);
+    tl.to('#falta', { autoAlpha: 0, duration: 0.3 }, abreQuadro + 0.15);
+    tl.to(s, { x: 664, y: 978, giro: 0, duration: m.lento - m.procura, ease: 'power2.inOut' }, m.procura + 0.05);
+    tl.to('#bateria', { autoAlpha: 1, duration: 0.25 }, m.lento - 0.15);
+    tl.to(s, { flui: 1, duration: 0.2 }, m.lento + 0.08);
+    tl.to(s, { bat: 9, duration: FECHO - m.lento, ease: 'none' }, m.lento + 0.1);
+    tl.to('#farol', { fill: '#F3EDE2', duration: 0.2 }, m.lento + 0.12);
+
+    // ---------- 7 · A luz do carregador vira o ponto do logo ----------
+    const luz = { tela: cam.projeta(m.lento + 0.1, [205, 874]), anel: html('span', '', $('#palco')), cheio: html('span', '', $('#palco')) };
+    tl.to('#raio-lento', { autoAlpha: 0, duration: 0.15 }, m.lento + 0.12);
+    fecho.acende(luz, m.lento + 0.15);
+    sai(['#mundo3d', '#bateria'], FECHO, { duration: 0.4 });
+    fecho.logo(FECHO + 0.05);
+  },
+
+  desenhar(t) {
+    if (!cam) return;
+    cam.aplica(t, camadas);
+    const el = (id) => document.getElementById(id);
+    // De perto, o contorno do carro recua para a entrada ser a única protagonista.
+    const recuo = Math.max(0.07, Math.min(1, 1 - (cam.pose(t).s - 1.6) / 2.2));
+    el('roda').style.opacity = recuo.toFixed(3);
+    el('farol').style.opacity = recuo.toFixed(3);
+    el('contorno').style.strokeOpacity = recuo.toFixed(3);
+    for (const c of ['longe', 'medio']) el(c).style.opacity = Math.max(0, (recuo - 0.07) / 0.93).toFixed(3);
+    // Rótulos que acompanham a peça, fora da câmera (texto não cresce e fica na zona segura).
+    const [lx, ly] = cam.projeta(t, [112, 672]);
+    el('livre').style.transform = `translate(${Math.max(112, lx).toFixed(2)}px,${(ly - 78).toFixed(2)}px)`;
+    const [bx, by] = cam.projeta(t, [610, 730]);
+    el('bateria').style.translate = `${Math.min(626, bx).toFixed(2)}px ${(by - 60).toFixed(2)}px`;
+    el('bateria-num').textContent = `${Math.floor(s.bat)}%`;
+    el('bateria-enche').setAttribute('width', Math.max(4, 0.64 * s.bat).toFixed(2));
+    // Plugue de lado e cabo: sai do carregador, pesa e chega nas costas do plugue.
+    const tr = `translate(${s.x.toFixed(2)} ${s.y.toFixed(2)}) rotate(${(-s.giro).toFixed(2)})`;
+    el('lado-rapido').setAttribute('transform', tr);
+    el('lado-lento').setAttribute('transform', tr);
+    const lento = s.saida > 0.5;
+    const [ax, ay] = lento ? [300, 970] : [312, 985];
+    const rec = lento ? 128 : 140;
+    const g = (s.giro * Math.PI) / 180;
+    const px = s.x - rec * Math.cos(g);
+    const py = s.y + rec * Math.sin(g) - 2;
+    const vao = Math.max(0, px - ax);
+    const barriga = 165 - 0.18 * vao;
+    const d = `M${ax} ${ay}C${(ax + 62 + vao * 0.08).toFixed(1)} ${(ay + barriga).toFixed(1)} ${(px - 62 - vao * 0.08).toFixed(1)} ${(py + barriga).toFixed(1)} ${px.toFixed(1)} ${py.toFixed(1)}`;
+    el('cabo').setAttribute('d', d);
+    corrente.setAttribute('d', d);
+    corrente.style.strokeDashoffset = (-(t * 0.6) % 0.15).toFixed(4);
+    corrente.style.opacity = s.flui.toFixed(3);
+    const lc = el('luz-costas');
+    lc.style.strokeDasharray = '.08 .1';
+    lc.style.strokeDashoffset = (-(t * 1.1) % 0.18).toFixed(4);
+    lc.style.opacity = s.luzCostas.toFixed(3);
+  },
+});
+</script>
+</body>
+</html>

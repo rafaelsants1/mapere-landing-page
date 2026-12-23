@@ -1,0 +1,403 @@
+{
+  "origem": "narracao-take-a.mp3 e narracao-take-a.palavras.json (_motor/alinhar.py (pausas + DTW com a voz do Windows)), com as pausas de montar-narracao.mjs",
+  "take": "a",
+  "duracao": 21.625,
+  "fala": {
+    "ini": 0.22,
+    "fim": 20.625
+  },
+  "frases": [
+    {
+      "texto": "O carregador tá livre, mas o plugue não encaixa.",
+      "ini": 0.22,
+      "fim": 2.58,
+      "naTake": [
+        0.22,
+        2.58
+      ],
+      "pausaDepois": 0.65,
+      "pausaNaTake": 0.65
+    },
+    {
+      "texto": "O motivo tá na entrada do carro.",
+      "ini": 3.23,
+      "fim": 4.895,
+      "naTake": [
+        3.23,
+        4.895
+      ],
+      "pausaDepois": 0.68,
+      "pausaNaTake": 0.68
+    },
+    {
+      "texto": "Muito híbrido só aceita a recarga lenta.",
+      "ini": 5.575,
+      "fim": 7.64,
+      "naTake": [
+        5.575,
+        7.64
+      ],
+      "pausaDepois": 0.71,
+      "pausaNaTake": 0.71
+    },
+    {
+      "texto": "O plugue rápido tem",
+      "ini": 8.35,
+      "fim": 9.35,
+      "naTake": [
+        8.35,
+        9.35
+      ],
+      "pausaDepois": 0.21,
+      "pausaNaTake": 0.01
+    },
+    {
+      "texto": "dois pinos a mais, embaixo.",
+      "ini": 9.56,
+      "fim": 11.115,
+      "naTake": [
+        9.36,
+        10.915
+      ],
+      "pausaDepois": 0.63,
+      "pausaNaTake": 0.63
+    },
+    {
+      "texto": "Abre a tampa e olha: tem dois furos grandes embaixo?",
+      "ini": 11.745,
+      "fim": 14.55,
+      "naTake": [
+        11.545,
+        14.35
+      ],
+      "pausaDepois": 0.4,
+      "pausaNaTake": 0.355
+    },
+    {
+      "texto": "Aceita a rápida.",
+      "ini": 14.95,
+      "fim": 15.825,
+      "naTake": [
+        14.705,
+        15.58
+      ],
+      "pausaDepois": 0.62,
+      "pausaNaTake": 0.62
+    },
+    {
+      "texto": "Não tem?",
+      "ini": 16.445,
+      "fim": 16.85,
+      "naTake": [
+        16.2,
+        16.605
+      ],
+      "pausaDepois": 0.35,
+      "pausaNaTake": 0.35
+    },
+    {
+      "texto": "Procura um carregador lento.",
+      "ini": 17.2,
+      "fim": 18.305,
+      "naTake": [
+        16.955,
+        18.06
+      ],
+      "pausaDepois": 0.695,
+      "pausaNaTake": 0.695
+    },
+    {
+      "texto": "Siga pra acompanhar a construção.",
+      "ini": 19,
+      "fim": 20.625,
+      "naTake": [
+        18.755,
+        20.38
+      ],
+      "pausaDepois": null,
+      "pausaNaTake": null
+    }
+  ],
+  "palavras": [
+    {
+      "texto": "O",
+      "ini": 0.22,
+      "fim": 0.29
+    },
+    {
+      "texto": "carregador",
+      "ini": 0.3,
+      "fim": 0.8
+    },
+    {
+      "texto": "tá",
+      "ini": 0.81,
+      "fim": 0.92
+    },
+    {
+      "texto": "livre,",
+      "ini": 0.93,
+      "fim": 1.39
+    },
+    {
+      "texto": "mas",
+      "ini": 1.4,
+      "fim": 1.61
+    },
+    {
+      "texto": "o",
+      "ini": 1.62,
+      "fim": 1.67
+    },
+    {
+      "texto": "plugue",
+      "ini": 1.68,
+      "fim": 1.93
+    },
+    {
+      "texto": "não",
+      "ini": 1.94,
+      "fim": 2.09
+    },
+    {
+      "texto": "encaixa.",
+      "ini": 2.1,
+      "fim": 2.58
+    },
+    {
+      "texto": "O",
+      "ini": 3.23,
+      "fim": 3.29
+    },
+    {
+      "texto": "motivo",
+      "ini": 3.27,
+      "fim": 3.76
+    },
+    {
+      "texto": "tá",
+      "ini": 3.77,
+      "fim": 3.93
+    },
+    {
+      "texto": "na",
+      "ini": 3.94,
+      "fim": 4.05
+    },
+    {
+      "texto": "entrada",
+      "ini": 4.06,
+      "fim": 4.45
+    },
+    {
+      "texto": "do",
+      "ini": 4.46,
+      "fim": 4.54
+    },
+    {
+      "texto": "carro.",
+      "ini": 4.55,
+      "fim": 4.895
+    },
+    {
+      "texto": "Muito",
+      "ini": 5.575,
+      "fim": 5.91
+    },
+    {
+      "texto": "híbrido",
+      "ini": 5.92,
+      "fim": 6.28
+    },
+    {
+      "texto": "só",
+      "ini": 6.29,
+      "fim": 6.49
+    },
+    {
+      "texto": "aceita",
+      "ini": 6.5,
+      "fim": 6.83
+    },
+    {
+      "texto": "a",
+      "ini": 6.84,
+      "fim": 6.88
+    },
+    {
+      "texto": "recarga",
+      "ini": 6.89,
+      "fim": 7.24
+    },
+    {
+      "texto": "lenta.",
+      "ini": 7.25,
+      "fim": 7.64
+    },
+    {
+      "texto": "O",
+      "ini": 8.35,
+      "fim": 8.42
+    },
+    {
+      "texto": "plugue",
+      "ini": 8.43,
+      "fim": 8.7
+    },
+    {
+      "texto": "rápido",
+      "ini": 8.71,
+      "fim": 9.16
+    },
+    {
+      "texto": "tem",
+      "ini": 9.17,
+      "fim": 9.35
+    },
+    {
+      "texto": "dois",
+      "ini": 9.56,
+      "fim": 9.8
+    },
+    {
+      "texto": "pinos",
+      "ini": 9.81,
+      "fim": 10.11
+    },
+    {
+      "texto": "a",
+      "ini": 10.12,
+      "fim": 10.17
+    },
+    {
+      "texto": "mais,",
+      "ini": 10.18,
+      "fim": 10.6
+    },
+    {
+      "texto": "embaixo.",
+      "ini": 10.61,
+      "fim": 11.115
+    },
+    {
+      "texto": "Abre",
+      "ini": 11.745,
+      "fim": 11.93
+    },
+    {
+      "texto": "a",
+      "ini": 11.94,
+      "fim": 11.98
+    },
+    {
+      "texto": "tampa",
+      "ini": 11.99,
+      "fim": 12.29
+    },
+    {
+      "texto": "e",
+      "ini": 12.3,
+      "fim": 12.34
+    },
+    {
+      "texto": "olha:",
+      "ini": 12.35,
+      "fim": 12.655
+    },
+    {
+      "texto": "tem",
+      "ini": 13.01,
+      "fim": 13.1
+    },
+    {
+      "texto": "dois",
+      "ini": 13.11,
+      "fim": 13.33
+    },
+    {
+      "texto": "furos",
+      "ini": 13.34,
+      "fim": 13.64
+    },
+    {
+      "texto": "grandes",
+      "ini": 13.65,
+      "fim": 14.08
+    },
+    {
+      "texto": "embaixo?",
+      "ini": 14.09,
+      "fim": 14.55
+    },
+    {
+      "texto": "Aceita",
+      "ini": 14.95,
+      "fim": 15.345
+    },
+    {
+      "texto": "a",
+      "ini": 15.355,
+      "fim": 15.395
+    },
+    {
+      "texto": "rápida.",
+      "ini": 15.405,
+      "fim": 15.825
+    },
+    {
+      "texto": "Não",
+      "ini": 16.445,
+      "fim": 16.605
+    },
+    {
+      "texto": "tem?",
+      "ini": 16.615,
+      "fim": 16.85
+    },
+    {
+      "texto": "Procura",
+      "ini": 17.2,
+      "fim": 17.435
+    },
+    {
+      "texto": "um",
+      "ini": 17.445,
+      "fim": 17.495
+    },
+    {
+      "texto": "carregador",
+      "ini": 17.505,
+      "fim": 17.985
+    },
+    {
+      "texto": "lento.",
+      "ini": 17.995,
+      "fim": 18.305
+    },
+    {
+      "texto": "Siga",
+      "ini": 19,
+      "fim": 19.325
+    },
+    {
+      "texto": "pra",
+      "ini": 19.335,
+      "fim": 19.495
+    },
+    {
+      "texto": "acompanhar",
+      "ini": 19.505,
+      "fim": 19.995
+    },
+    {
+      "texto": "a",
+      "ini": 20.005,
+      "fim": 20.045
+    },
+    {
+      "texto": "construção.",
+      "ini": 20.055,
+      "fim": 20.625
+    }
+  ]
+}

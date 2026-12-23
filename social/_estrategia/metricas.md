@@ -168,7 +168,17 @@ Os comentários do TikTok incluem as respostas da própria conta: o 03b e o 06 t
 
   | Vídeo | Teste | Dia e hora | Duração | TikTok: visualizações | % em 1 s | % em 3 s | % em 6 s | Tempo médio | % até o fim | Para Você / perfil / busca | Instagram: visualizações | Tempo médio | Curtidas, envios, salvos, comentários (as duas redes) | Seguidores ganhos |
   |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-  | 08 recarga parou | T3 (curto) e T2 | a preencher | 22,7 s | | | | | | | | | | | |
+  | 08 recarga parou | T3 (curto) e T2 | ter 08/12 (Instagram às 13h47; no TikTok, a hora não foi lida) | 22,7 s | 242 | 77% | 52% | 35% | 6,6 s | 6,3% | 97,3% / 1,0% / 1,7% | 458 | 12 s | TikTok 11, 0, 1, 0. Instagram 5, 0, 0, 0 | TikTok 1, Instagram 0 |
+  | 09 plugue não encaixa | T3 (curto) | a preencher | 21,4 s | | | | | | | | | | | |
+
+  Leitura do 08, feita em 23/12 (painel do TikTok atualizado em 22/12), acumulado de 14 dias. A entrega do TikTok parou no 1º dia: 289, 5, 2, 0, 0, 0, 0 visualizações por dia no gráfico.
+  - Retenção no TikTok, do segundo 1 ao 22: 77, 62, 52, 46, 40, 35, 33, 30, 29, 28, 28, 27, 26, 26, 26, 24, 23, 23, 22, 22, 20, 9%.
+  - **T2: passou** (35 ÷ 52 = 67%; o critério é 60%).
+  - **T3: leitura parcial, abaixo do critério.** 6,3% até o fim, contra 5,7% do 03b, que é longo. O critério pede o dobro. Falta comparar com o longo novo. No apoio, o tempo médio dividido pela duração deu 29% no TikTok (03b: 31%) e 53% no Instagram (03b: 40%).
+  - A curva cai de 77% para 35% entre 1 e 6 s, fica quase parada dos 8 aos 20 s e despenca no último segundo, já na chamada final (20% para 9%).
+  - Termos de busca (20% cada): "Carro eletrico nao consigo carregar", "Quando o carro carregar parar", "carrinho elétrico não quer carregar", "carro eletrico aparece carga comcluida mas nao está" e "carro eletrico de carga".
+  - TikTok, 277 espectadores: 91% novos, 99% não seguidores; 18-24: 36%, 25-34: 41%, 35-44: 15%, 45-54: 7%, 55+: 1%; masculino 88%. Instagram: alcance 385, 389 visualizadores, 1 h 20 min de tempo total.
+- 09 plugue não encaixa (`social/09-nao-carrega-nesse/`): segundo curto do T3, com 21,4 s, aprovado pelo Rafael em 23/12. Mesmo critério e mesmas leituras do 08 (72 h no TikTok, 48 h no Instagram). **Duas variáveis a mais que a duração:** o estilo novo, com câmera e profundidade, e a voz, que passou a ser a Charon, do Gemini. O longo que vier depois precisa do mesmo estilo e da mesma voz para a comparação valer; o 09 contra o 08 ou o 03b não isola a duração.
 - 04 refeito (`social/04b-4-status-sem-marca/`): estava marcado para sexta, 20/11, às 19h30, e foi ao ar antes, na quarta, 18/11, às 19h50. Critério do T2: dos que estavam no vídeo em 3 s, 60% ou mais continuam em 6 s, no TikTok (% em 6 s dividido por % em 3 s). Base do 04: 36%. No 04b, a linha 2 é mais curta: em 6 s a voz está na pausa antes de "Livre:", e no 04 ainda estava em "status.".
 
 ## Coleta de 25/11

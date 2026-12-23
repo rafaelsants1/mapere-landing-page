@@ -1,0 +1,117 @@
+{
+  "_como_ler": "fala: o texto enviado à ElevenLabs. [tom] é marcação do eleven_v4 e não é falada; {0.6} depois de uma frase pede 0,6 s de silêncio antes da próxima (sem {} fica a pausa da própria take). tela: a legenda, em blocos separados por ' | '; {4|quatro} mostra 4 e casa com 'quatro' na voz. Sem tela, a legenda sai da fala em blocos de até 20 letras. marcas: nome -> 'linha:palavra', com #n para a n-ésima vez e :fim para o fim da palavra.",
+  "video": "09",
+  "titulo": [
+    "Por que o plugue",
+    "não encaixa?"
+  ],
+  "saida": "mapere-plugue-nao-encaixa.mp4",
+  "voz": {
+    "voice_id": "Charon",
+    "nome": "Charon (Gemini), tom direto",
+    "modelo": "gemini-speak"
+  },
+  "entrada": 0.2,
+  "sobra": 1,
+  "capitulos": [],
+  "linhas": [
+    {
+      "fala": "[matter-of-fact] O carregador tá livre, mas o plugue não encaixa. {0.2}",
+      "tela": "O carregador | tá livre, mas | o plugue não encaixa."
+    },
+    {
+      "fala": "O motivo tá na entrada do carro. {0.2}",
+      "tela": "O motivo tá | na entrada do carro."
+    },
+    {
+      "fala": "[conversational] Muito híbrido só aceita a recarga lenta. {0.3}",
+      "tela": "Muito híbrido | só aceita | a recarga lenta."
+    },
+    {
+      "fala": "O plugue rápido tem {+0.2} dois pinos a mais, embaixo. {0.3}",
+      "tela": "O plugue rápido | tem {2|dois} pinos | a mais, embaixo."
+    },
+    {
+      "fala": "Abre a tampa e olha: tem dois furos grandes embaixo? {0.4} Aceita a rápida. {0.3}",
+      "tela": "Abre a tampa | e olha: tem {2|dois} | furos grandes | embaixo? | Aceita a rápida."
+    },
+    {
+      "fala": "Não tem? {0.3} Procura um carregador lento. {0.4}",
+      "tela": "Não tem? Procura | um carregador lento."
+    },
+    {
+      "fala": "[firm] Siga pra acompanhar a construção.",
+      "tela": "Siga pra acompanhar a construção."
+    }
+  ],
+  "marcas": {
+    "carregador": "1:carregador",
+    "livre": "1:livre",
+    "plugue": "1:plugue",
+    "nao": "1:não",
+    "encaixa": "1:encaixa",
+    "motivo": "2:motivo",
+    "entrada": "2:entrada",
+    "hibrido": "3:híbrido",
+    "aceita": "3:aceita",
+    "lenta": "3:lenta",
+    "plugue4": "4:plugue",
+    "rapido": "4:rápido",
+    "dois": "4:dois",
+    "pinos": "4:pinos",
+    "mais": "4:mais",
+    "embaixo4": "4:embaixo",
+    "abre": "5:abre",
+    "tampa": "5:tampa",
+    "olha": "5:olha",
+    "dois5": "5:dois",
+    "furos": "5:furos",
+    "embaixo5": "5:embaixo",
+    "aceita5": "5:aceita",
+    "rapida": "5:rápida",
+    "naotem": "6:não",
+    "procura": "6:procura",
+    "lento": "6:lento"
+  },
+  "previa": [
+    {
+      "nome": "1-tenta",
+      "t": "plugue+0.1"
+    },
+    {
+      "nome": "2-nao-encaixa",
+      "t": "encaixa+0.3"
+    },
+    {
+      "nome": "3-entrada",
+      "t": "entrada+0.3"
+    },
+    {
+      "nome": "4-lenta",
+      "t": "lenta+0.3"
+    },
+    {
+      "nome": "5-pinos",
+      "t": "embaixo4+0.3"
+    },
+    {
+      "nome": "6-furos",
+      "t": "furos+0.4"
+    },
+    {
+      "nome": "7-rapida",
+      "t": "rapida+0.3"
+    },
+    {
+      "nome": "8-lento",
+      "t": "lento+0.3"
+    },
+    {
+      "nome": "9-logo",
+      "t": "fimFala+0.4"
+    }
+  ],
+  "capa": {
+    "t": "encaixa+0.3"
+  }
+}

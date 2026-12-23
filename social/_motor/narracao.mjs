@@ -57,7 +57,8 @@ const falaIni = silencios[0]?.ini === 0 ? silencios[0].fim : 0;
 const falaFim = silencios.at(-1)?.fim === duracaoTake ? silencios.at(-1).ini : duracaoTake;
 
 // 3. Palavras da transcrição, separadas em frases pela pontuação.
-const palavras = JSON.parse(readFileSync(transcricao, 'utf8'))
+const transcrito = JSON.parse(readFileSync(transcricao, 'utf8'));
+const palavras = transcrito
   // Marcações de tom entre colchetes não são faladas: se vierem na transcrição, saem aqui.
   .words.filter((w) => w.type === 'word' && !/^\[.*\]$/.test(w.text.trim()))
   .map((w) => ({ texto: w.text, ini: w.start, fim: Math.min(w.end, duracaoTake) }));
@@ -169,7 +170,7 @@ execFileSync('ffmpeg', ['-v', 'error', '-y', '-i', wav, '-c:a', 'libmp3lame', '-
 // 6. Alinhamento: o tempo de cada palavra já na faixa montada.
 const arred = (v) => Math.round(v * 1000) / 1000;
 const saida = {
-  origem: `narracao-take-${take}.mp3 e narracao-take-${take}.palavras.json (ElevenLabs), com as pausas de montar-narracao.mjs`,
+  origem: `narracao-take-${take}.mp3 e narracao-take-${take}.palavras.json (${transcrito.origem ?? 'ElevenLabs'}), com as pausas de montar-narracao.mjs`,
   take,
   duracao: arred(pos / TAXA),
   fala: { ini: arred(falaIni + desloca[0]), fim: arred(falaFim + desloca.at(-1)) },
