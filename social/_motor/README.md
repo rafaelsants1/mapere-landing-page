@@ -43,6 +43,7 @@ social/NN-slug/
 | tempo das palavras, sem ElevenLabs | `python _motor/alinhar.py 04 a` | para voz sem transcrição (Gemini, gravação própria): take MP3 → `narracao-take-a.palavras.json`. Rode antes do `narracao.mjs` |
 | legenda real | `node _motor/legenda.mjs 04` | tempos reais por palavra |
 | prévia | `node _motor/quadros.mjs 04` | um PNG por item da prévia, a checagem de movimento, a folha com a zona segura e a varredura de todos os quadros a 30 fps. Falha se algum texto sair da zona em qualquer quadro, e grava o pior quadro de cada caso em `previa/_fora/N.png`. Também falha se o quadro de 0 s e o de 0,5 s forem iguais (regra do T1: algo se mexe desde o primeiro quadro), e avisa sem barrar se menos de 1% dos pixels mudou. Os dois quadros ficam em `previa/_movimento/`. Com `--sem-varredura`, só a prévia e o movimento |
+| rascunho rápido | `node _motor/rascunho.mjs 04 [de] [ate] --som` | MP4 de prévia capturado em partes paralelas (`--partes 3`), com a narração se pedir `--som`. Volume e qualidade são de prévia; o final sai do `renderizar.mjs` |
 | folha | `node _motor/quadros.mjs 04 --folha 1.5` | um quadro a cada 1,5 s, para conferir o movimento |
 | quadros soltos | `node _motor/quadros.mjs 04 nada+0.2 12.5 --zona` | |
 | vídeo | `node _motor/renderizar.mjs 04 --sem-previa` | MP4 com CRF 19, -14 LUFS, BT.709. No fim, avisa (sem barrar) se algum texto saiu da zona segura em algum quadro |
@@ -63,6 +64,12 @@ O `k` traz:
 
 Sozinho, o kit cuida do título, da barra de capítulos, da legenda palavra por palavra (a última linha vira a chamada sob o logo), do ponto aceso que voa até o logo e do contrato com o motor (`data-pronto`, `__ir` e `__marcas`).
 
+Mundo 3D em linha (desde o vídeo 10): rode `npm --prefix _motor install` e carregue `kit/three.js` e `kit/mundo3d.js`. O `three.js` é gerado com `npm --prefix _motor run tres`.
+- `Mundo3D({ canvas, fov, neblina })` cria a cena, com `solido`, `linhas`, `fio` e `brilho` para os traços e as luzes.
+- `camera([{ t, pos, alvo, parado }])` recebe as chaves em ordem de tempo; a câmera não passa do ponto de uma chave. `parado: true` chega e sai com velocidade zero.
+- No `desenhar(t)`, chame `posiciona(t)` e `desenha()`. `projeta(p)` converte um ponto do mundo em pixels do palco, para prender uma etiqueta a um objeto.
+- Exemplo completo: `10-quebrado-na-estrada/_fonte/cena.html`.
+
 Câmera com profundidade (desde o vídeo 09): carregue também `kit/camera.js`. O mundo é um único `<svg>` com camadas `<g data-prof="p">`: 1 é o plano da ação, menos de 1 fica atrás e mais de 1 fica na frente.
 - `Camera({ ancora, inicio: { x, y, s } })` cria a câmera.
 - `vai(t, duracao, { x, y, s }, ease)` move. Os movimentos entram em ordem; se um começar antes de o anterior acabar, dá erro.
@@ -80,6 +87,6 @@ Regras que o kit já segue: status sempre com ícone e texto, texto essencial de
 - No GSAP, `x` num `<g>` de SVG sobrescreve o `transform` do atributo. Para posicionar, use um `<g transform>` externo e anime o grupo de dentro.
 - Na ElevenLabs, escrever "vertical 9:16" no prompt de imagem não muda o formato. É preciso pôr `aspect_ratio: 9:16` no nó (`creative_update_node`) antes de rodar.
 - A ElevenLabs entrega a fala corrida. As pausas sempre entram depois, no `narracao.mjs`, sem gastar crédito.
-- `alinhar.py` precisa do Windows com a voz "Microsoft Maria Desktop" (pt-BR) e de Python com numpy e scipy. Ele supõe que cada pausa da take cai em ponto, interrogação, exclamação ou dois-pontos. Se a contagem não bater, ajuste `--pausa`. Contagem igual com pausas em outro lugar passa sem aviso: num teste com o 08, o erro mediano foi de 0,08 s, mas um trecho saiu até 1,6 s fora. Confira os tempos impressos e ouça. Ele também não confere se a voz disse o texto certo.
+- `alinhar.py` precisa do Windows com a voz "Microsoft Maria Desktop" (pt-BR) e de Python com numpy e scipy. Ele supõe que cada pausa da take cai em ponto, interrogação, exclamação ou dois-pontos. Entre todas as pausas da take, ele escolhe as que melhor casam com a duração esperada de cada trecho, e imprime a razão entre as duas (`x1.04`). Trecho fora de x0.6 a x1.6 sai com CONFIRA: ajuste `--pausa` ou ouça ali. Use `--saida` para testar sem sobrescrever. Ele também não confere se a voz disse o texto certo.
 - O `narracao.mjs` só acrescenta silêncio. Se a pausa da take já é maior que o `{n}`, fica a da take.
 - O VS Code não toca AAC. Para ouvir no editor, gere uma cópia com áudio MP3. No celular, o MP4 final toca normal.

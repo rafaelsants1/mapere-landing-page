@@ -169,7 +169,8 @@ Os comentários do TikTok incluem as respostas da própria conta: o 03b e o 06 t
   | Vídeo | Teste | Dia e hora | Duração | TikTok: visualizações | % em 1 s | % em 3 s | % em 6 s | Tempo médio | % até o fim | Para Você / perfil / busca | Instagram: visualizações | Tempo médio | Curtidas, envios, salvos, comentários (as duas redes) | Seguidores ganhos |
   |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
   | 08 recarga parou | T3 (curto) e T2 | ter 08/12 (Instagram às 13h47; no TikTok, a hora não foi lida) | 22,7 s | 242 | 77% | 52% | 35% | 6,6 s | 6,3% | 97,3% / 1,0% / 1,7% | 458 | 12 s | TikTok 11, 0, 1, 0. Instagram 5, 0, 0, 0 | TikTok 1, Instagram 0 |
-  | 09 plugue não encaixa | T3 (curto) | a preencher | 21,4 s | | | | | | | | | | | |
+  | 09 plugue não encaixa | T3 (curto) | qua 23/12, por volta das 13h20 (nas duas redes) | 21,4 s | | | | | | | | | | | |
+  | 10 quebrado na estrada | T3 (longo) | a postar | 33,6 s | | | | | | | | | | | |
 
   Leitura do 08, feita em 23/12 (painel do TikTok atualizado em 22/12), acumulado de 14 dias. A entrega do TikTok parou no 1º dia: 289, 5, 2, 0, 0, 0, 0 visualizações por dia no gráfico.
   - Retenção no TikTok, do segundo 1 ao 22: 77, 62, 52, 46, 40, 35, 33, 30, 29, 28, 28, 27, 26, 26, 26, 24, 23, 23, 22, 22, 20, 9%.

@@ -1,0 +1,15 @@
+{
+  "name": "mapere-motor",
+  "private": true,
+  "type": "module",
+  "description": "Dependências do motor dos vídeos. `npm run tres` gera kit/three.js.",
+  "scripts": {
+    "tres": "esbuild kit/three-entrada.mjs --bundle --minify --format=iife --global-name=TRES --legal-comments=eof --outfile=kit/three.js"
+  },
+  "dependencies": {
+    "three": "0.188.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}

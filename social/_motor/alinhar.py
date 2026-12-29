@@ -1,11 +1,12 @@
 """Tempo de cada palavra de uma take, sem serviço externo.
 
 Serve para vozes que não vêm com transcrição (Gemini, gravação própria). As pausas da
-take dão o começo e o fim de cada trecho entre . ? ! e dois-pontos. Dentro do trecho, a
+take dão o começo e o fim de cada trecho entre . ? ! e dois-pontos: entre todas as pausas,
+ficam as que melhor casam com a duração de cada trecho na voz do Windows. Dentro dele, a
 fala é comparada (MFCC + DTW) com a voz pt-BR do Windows dizendo o mesmo texto, que
 informa quando cada palavra começa. Não confere SE a take disse o texto certo: ouça.
 
-Uso: python _motor/alinhar.py 09 a [--pausa 0.25]
+Uso: python _motor/alinhar.py 09 a [--pausa 0.1]
 Lê  _fonte/audio/narracao-take-a.mp3 e escreve narracao-take-a.palavras.json,
 no formato que o narracao.mjs lê.
 """
@@ -18,7 +19,7 @@ from scipy.spatial.distance import cdist
 TAXA, PASSO, JAN = 16000, 160, 400
 sys.stdout.reconfigure(encoding='utf8')
 nn, take = sys.argv[1], sys.argv[2]
-pausa = float(sys.argv[sys.argv.index('--pausa') + 1]) if '--pausa' in sys.argv else 0.25
+pausa = float(sys.argv[sys.argv.index('--pausa') + 1]) if '--pausa' in sys.argv else 0.1
 raiz = Path(__file__).resolve().parent.parent
 video = next(p for p in raiz.iterdir() if p.is_dir() and p.name.startswith(nn + '-'))
 audio = video / '_fonte' / 'audio'
@@ -49,7 +50,7 @@ def mfcc(x):
     return (c - c.mean(0)) / (c.std(0) + 1e-6)
 
 
-def fala(x, limiar):
+def fala(x, limiar, pausa=0.25):
     """Trechos com som [(ini, fim)], juntando pausas menores que `pausa`."""
     r = np.sqrt((quadros(x) ** 2).mean(1)) > 10 ** (limiar / 20)
     t, saida = np.where(r)[0], []
@@ -71,9 +72,9 @@ for w in texto.split():
         trechos.append(atual); atual = []
 
 x = pcm(audio / f'narracao-take-{take}.mp3')
-sons = fala(x, -42)
-if len(sons) != len(trechos):
-    print('A take tem', len(sons), 'trechos de fala e o roteiro tem', len(trechos), '- ajuste --pausa.')
+sons = fala(x, -42, pausa)
+if len(sons) < len(trechos):
+    print('A take tem', len(sons), 'trechos de fala e o roteiro tem', len(trechos), '- diminua --pausa.')
     for s in sons: print('  %.2f - %.2f' % tuple(s))
     sys.exit(1)
 
@@ -112,6 +113,34 @@ for l in r.stdout.split():
     i, c, ms = map(int, l.split(';'))
     marcas.setdefault(i, {})[c] = ms / 1000
 
+# Quais pausas da take separam os trechos: programação dinâmica. Custo = quanto a duração
+# foge da esperada (a do Windows, na velocidade média da take), menos um bônus por pausa longa.
+refs = [pcm(tmp / f'{i}.wav') for i in range(len(trechos))]
+esperado = []
+for r_ in refs:
+    l_ = fala(r_, -45)
+    esperado.append(l_[-1][1] - l_[0][0])
+ritmo = sum(b - a for a, b in sons) / sum(esperado)
+T, S = len(trechos), len(sons)
+custo, volta = np.full((T + 1, S + 1), np.inf), np.zeros((T + 1, S + 1), int)
+custo[0, 0] = 0
+for i in range(1, T + 1):
+    for k in range(i, S + 1):
+        bonus = 2 * min(0.5, sons[k][0] - sons[k - 1][1]) if k < S else 0
+        for j in range(i - 1, k):
+            c = custo[i - 1, j] + 4 * np.log((sons[k - 1][1] - sons[j][0]) / (esperado[i - 1] * ritmo)) ** 2 - bonus
+            if c < custo[i, k]:
+                custo[i, k], volta[i, k] = c, j
+juntos, k = [], S
+for i in range(T, 0, -1):
+    j = volta[i, k]
+    juntos.append((sons[j][0], sons[k - 1][1])); k = j
+sons = juntos[::-1]
+for ws, e, (a, b) in zip(trechos, esperado, sons):
+    fora = (b - a) / (e * ritmo)
+    print('%6.2f %6.2f  x%.2f%s  %s' % (a, b, fora, ' CONFIRA' if not 0.6 < fora < 1.6 else '', ' '.join(ws)))
+print()
+
 # 3. DTW trecho a trecho: leva o começo de cada palavra da referência para a take.
 palavras = []
 for i, (ws, (ini, fim)) in enumerate(zip(trechos, sons)):
@@ -122,7 +151,7 @@ for i, (ws, (ini, fim)) in enumerate(zip(trechos, sons)):
     falta = [w for w, p in zip(ws, pos) if p not in m]
     if falta:
         sys.exit(f'A voz do Windows não marcou {falta} no trecho {i + 1}. {r.stderr[:300]}')
-    ref = pcm(tmp / f'{i}.wav')
+    ref = refs[i]
     lim = fala(ref, -45)
     ra, rb = lim[0][0], lim[-1][1]
     A, B = mfcc(ref[int(ra * TAXA):int(rb * TAXA)]), mfcc(x[int(ini * TAXA):int(fim * TAXA)])
@@ -145,6 +174,6 @@ for i, (ws, (ini, fim)) in enumerate(zip(trechos, sons)):
     for j, w in enumerate(ws):
         palavras.append({'text': w, 'type': 'word', 'start': round(ts[j], 3), 'end': round(max(ts[j] + 0.04, ts[j + 1] - 0.01), 3)})
 
-saida = audio / f'narracao-take-{take}.palavras.json'
+saida = Path(sys.argv[sys.argv.index('--saida') + 1]) if '--saida' in sys.argv else audio / f'narracao-take-{take}.palavras.json'
 saida.write_text(json.dumps({'origem': '_motor/alinhar.py (pausas + DTW com a voz do Windows)', 'words': palavras}, ensure_ascii=False, indent=1), encoding='utf8')
 for p in palavras: print('%6.2f %6.2f  %s' % (p['start'], p['end'], p['text']))

@@ -1,0 +1,626 @@
+{
+  "origem": "narracao-take-b.mp3 e narracao-take-b.palavras.json (_motor/alinhar.py (pausas + DTW com a voz do Windows)), com as pausas de montar-narracao.mjs",
+  "take": "b",
+  "duracao": 33.765,
+  "fala": {
+    "ini": 0.2,
+    "fim": 32.765
+  },
+  "frases": [
+    {
+      "texto": "Bateria no fim, e o carregador da estrada tá apagado.",
+      "ini": 0.2,
+      "fim": 3.005,
+      "naTake": [
+        0.14,
+        2.945
+      ],
+      "pausaDepois": 0.415,
+      "pausaNaTake": 0.415
+    },
+    {
+      "texto": "Três jeitos de não ficar na mão.",
+      "ini": 3.42,
+      "fim": 5.07,
+      "naTake": [
+        3.36,
+        5.01
+      ],
+      "pausaDepois": 0.4,
+      "pausaNaTake": 0.385
+    },
+    {
+      "texto": "Um: para antes de precisar.",
+      "ini": 5.47,
+      "fim": 7.515,
+      "naTake": [
+        5.395,
+        7.44
+      ],
+      "pausaDepois": 0.405,
+      "pausaNaTake": 0.405
+    },
+    {
+      "texto": "Com bateria sobrando, carregador quebrado vira só um desvio.",
+      "ini": 7.92,
+      "fim": 10.835,
+      "naTake": [
+        7.845,
+        10.76
+      ],
+      "pausaDepois": 0.57,
+      "pausaNaTake": 0.57
+    },
+    {
+      "texto": "Dois: já sai com uma segunda parada marcada.",
+      "ini": 11.405,
+      "fim": 14.225,
+      "naTake": [
+        11.33,
+        14.15
+      ],
+      "pausaDepois": 0.34,
+      "pausaNaTake": 0.34
+    },
+    {
+      "texto": "E guarda bateria pra chegar nela.",
+      "ini": 14.565,
+      "fim": 16.075,
+      "naTake": [
+        14.49,
+        16
+      ],
+      "pausaDepois": 0.56,
+      "pausaNaTake": 0.56
+    },
+    {
+      "texto": "Três: antes de ir, vê o que outros motoristas contaram do posto.",
+      "ini": 16.635,
+      "fim": 20.255,
+      "naTake": [
+        16.56,
+        20.18
+      ],
+      "pausaDepois": 0.31,
+      "pausaNaTake": 0.31
+    },
+    {
+      "texto": "Quanto mais recente, melhor.",
+      "ini": 20.565,
+      "fim": 21.73,
+      "naTake": [
+        20.49,
+        21.655
+      ],
+      "pausaDepois": 0.53,
+      "pausaNaTake": 0.53
+    },
+    {
+      "texto": "Já tá no aperto?",
+      "ini": 22.26,
+      "fim": 23.06,
+      "naTake": [
+        22.185,
+        22.985
+      ],
+      "pausaDepois": 0.27,
+      "pausaNaTake": 0.27
+    },
+    {
+      "texto": "Vai mais devagar, com segurança.",
+      "ini": 23.33,
+      "fim": 24.995,
+      "naTake": [
+        23.255,
+        24.92
+      ],
+      "pausaDepois": 0.35,
+      "pausaNaTake": 0.205
+    },
+    {
+      "texto": "O carro gasta menos.",
+      "ini": 25.345,
+      "fim": 26.255,
+      "naTake": [
+        25.125,
+        26.035
+      ],
+      "pausaDepois": 0.455,
+      "pausaNaTake": 0.455
+    },
+    {
+      "texto": "O Mapere vai mostrar se o posto tá funcionando e há quanto tempo alguém confirmou.",
+      "ini": 26.71,
+      "fim": 30.885,
+      "naTake": [
+        26.49,
+        30.665
+      ],
+      "pausaDepois": 0.4,
+      "pausaNaTake": 0.4
+    },
+    {
+      "texto": "Siga pra acompanhar a construção.",
+      "ini": 31.285,
+      "fim": 32.765,
+      "naTake": [
+        31.065,
+        32.545
+      ],
+      "pausaDepois": null,
+      "pausaNaTake": null
+    }
+  ],
+  "palavras": [
+    {
+      "texto": "Bateria",
+      "ini": 0.2,
+      "fim": 0.64
+    },
+    {
+      "texto": "no",
+      "ini": 0.65,
+      "fim": 0.75
+    },
+    {
+      "texto": "fim,",
+      "ini": 0.76,
+      "fim": 1.15
+    },
+    {
+      "texto": "e",
+      "ini": 1.16,
+      "fim": 1.2
+    },
+    {
+      "texto": "o",
+      "ini": 1.21,
+      "fim": 1.28
+    },
+    {
+      "texto": "carregador",
+      "ini": 1.29,
+      "fim": 1.85
+    },
+    {
+      "texto": "da",
+      "ini": 1.86,
+      "fim": 1.95
+    },
+    {
+      "texto": "estrada",
+      "ini": 1.96,
+      "fim": 2.36
+    },
+    {
+      "texto": "tá",
+      "ini": 2.37,
+      "fim": 2.46
+    },
+    {
+      "texto": "apagado.",
+      "ini": 2.47,
+      "fim": 3.005
+    },
+    {
+      "texto": "Três",
+      "ini": 3.42,
+      "fim": 3.71
+    },
+    {
+      "texto": "jeitos",
+      "ini": 3.72,
+      "fim": 4.11
+    },
+    {
+      "texto": "de",
+      "ini": 4.12,
+      "fim": 4.19
+    },
+    {
+      "texto": "não",
+      "ini": 4.2,
+      "fim": 4.38
+    },
+    {
+      "texto": "ficar",
+      "ini": 4.39,
+      "fim": 4.71
+    },
+    {
+      "texto": "na",
+      "ini": 4.72,
+      "fim": 4.82
+    },
+    {
+      "texto": "mão.",
+      "ini": 4.83,
+      "fim": 5.07
+    },
+    {
+      "texto": "Um:",
+      "ini": 5.47,
+      "fim": 5.76
+    },
+    {
+      "texto": "para",
+      "ini": 6.175,
+      "fim": 6.43
+    },
+    {
+      "texto": "antes",
+      "ini": 6.44,
+      "fim": 6.865
+    },
+    {
+      "texto": "de",
+      "ini": 6.875,
+      "fim": 6.965
+    },
+    {
+      "texto": "precisar.",
+      "ini": 6.975,
+      "fim": 7.515
+    },
+    {
+      "texto": "Com",
+      "ini": 7.92,
+      "fim": 7.985
+    },
+    {
+      "texto": "bateria",
+      "ini": 7.995,
+      "fim": 8.395
+    },
+    {
+      "texto": "sobrando,",
+      "ini": 8.405,
+      "fim": 9.005
+    },
+    {
+      "texto": "carregador",
+      "ini": 9.015,
+      "fim": 9.485
+    },
+    {
+      "texto": "quebrado",
+      "ini": 9.495,
+      "fim": 9.945
+    },
+    {
+      "texto": "vira",
+      "ini": 9.955,
+      "fim": 10.115
+    },
+    {
+      "texto": "só",
+      "ini": 10.125,
+      "fim": 10.305
+    },
+    {
+      "texto": "um",
+      "ini": 10.315,
+      "fim": 10.375
+    },
+    {
+      "texto": "desvio.",
+      "ini": 10.385,
+      "fim": 10.835
+    },
+    {
+      "texto": "Dois:",
+      "ini": 11.405,
+      "fim": 11.76
+    },
+    {
+      "texto": "já",
+      "ini": 12.085,
+      "fim": 12.235
+    },
+    {
+      "texto": "sai",
+      "ini": 12.245,
+      "fim": 12.525
+    },
+    {
+      "texto": "com",
+      "ini": 12.535,
+      "fim": 12.715
+    },
+    {
+      "texto": "uma",
+      "ini": 12.725,
+      "fim": 12.865
+    },
+    {
+      "texto": "segunda",
+      "ini": 12.875,
+      "fim": 13.315
+    },
+    {
+      "texto": "parada",
+      "ini": 13.325,
+      "fim": 13.715
+    },
+    {
+      "texto": "marcada.",
+      "ini": 13.725,
+      "fim": 14.225
+    },
+    {
+      "texto": "E",
+      "ini": 14.565,
+      "fim": 14.645
+    },
+    {
+      "texto": "guarda",
+      "ini": 14.655,
+      "fim": 14.925
+    },
+    {
+      "texto": "bateria",
+      "ini": 14.935,
+      "fim": 15.365
+    },
+    {
+      "texto": "pra",
+      "ini": 15.375,
+      "fim": 15.495
+    },
+    {
+      "texto": "chegar",
+      "ini": 15.505,
+      "fim": 15.765
+    },
+    {
+      "texto": "nela.",
+      "ini": 15.775,
+      "fim": 16.075
+    },
+    {
+      "texto": "Três:",
+      "ini": 16.635,
+      "fim": 16.94
+    },
+    {
+      "texto": "antes",
+      "ini": 17.255,
+      "fim": 17.545
+    },
+    {
+      "texto": "de",
+      "ini": 17.555,
+      "fim": 17.715
+    },
+    {
+      "texto": "ir,",
+      "ini": 17.725,
+      "fim": 18.105
+    },
+    {
+      "texto": "vê",
+      "ini": 18.115,
+      "fim": 18.245
+    },
+    {
+      "texto": "o",
+      "ini": 18.255,
+      "fim": 18.315
+    },
+    {
+      "texto": "que",
+      "ini": 18.325,
+      "fim": 18.445
+    },
+    {
+      "texto": "outros",
+      "ini": 18.455,
+      "fim": 18.775
+    },
+    {
+      "texto": "motoristas",
+      "ini": 18.785,
+      "fim": 19.335
+    },
+    {
+      "texto": "contaram",
+      "ini": 19.345,
+      "fim": 19.775
+    },
+    {
+      "texto": "do",
+      "ini": 19.785,
+      "fim": 19.865
+    },
+    {
+      "texto": "posto.",
+      "ini": 19.875,
+      "fim": 20.255
+    },
+    {
+      "texto": "Quanto",
+      "ini": 20.565,
+      "fim": 20.745
+    },
+    {
+      "texto": "mais",
+      "ini": 20.755,
+      "fim": 20.925
+    },
+    {
+      "texto": "recente,",
+      "ini": 20.935,
+      "fim": 21.385
+    },
+    {
+      "texto": "melhor.",
+      "ini": 21.395,
+      "fim": 21.73
+    },
+    {
+      "texto": "Já",
+      "ini": 22.26,
+      "fim": 22.385
+    },
+    {
+      "texto": "tá",
+      "ini": 22.395,
+      "fim": 22.515
+    },
+    {
+      "texto": "no",
+      "ini": 22.525,
+      "fim": 22.565
+    },
+    {
+      "texto": "aperto?",
+      "ini": 22.575,
+      "fim": 23.06
+    },
+    {
+      "texto": "Vai",
+      "ini": 23.33,
+      "fim": 23.465
+    },
+    {
+      "texto": "mais",
+      "ini": 23.475,
+      "fim": 23.635
+    },
+    {
+      "texto": "devagar,",
+      "ini": 23.645,
+      "fim": 24.195
+    },
+    {
+      "texto": "com",
+      "ini": 24.205,
+      "fim": 24.365
+    },
+    {
+      "texto": "segurança.",
+      "ini": 24.375,
+      "fim": 24.995
+    },
+    {
+      "texto": "O",
+      "ini": 25.345,
+      "fim": 25.405
+    },
+    {
+      "texto": "carro",
+      "ini": 25.4,
+      "fim": 25.62
+    },
+    {
+      "texto": "gasta",
+      "ini": 25.63,
+      "fim": 25.87
+    },
+    {
+      "texto": "menos.",
+      "ini": 25.88,
+      "fim": 26.255
+    },
+    {
+      "texto": "O",
+      "ini": 26.71,
+      "fim": 26.77
+    },
+    {
+      "texto": "Mapere",
+      "ini": 26.78,
+      "fim": 27.24
+    },
+    {
+      "texto": "vai",
+      "ini": 27.25,
+      "fim": 27.42
+    },
+    {
+      "texto": "mostrar",
+      "ini": 27.43,
+      "fim": 27.82
+    },
+    {
+      "texto": "se",
+      "ini": 27.83,
+      "fim": 27.92
+    },
+    {
+      "texto": "o",
+      "ini": 27.93,
+      "fim": 27.97
+    },
+    {
+      "texto": "posto",
+      "ini": 27.98,
+      "fim": 28.29
+    },
+    {
+      "texto": "tá",
+      "ini": 28.3,
+      "fim": 28.4
+    },
+    {
+      "texto": "funcionando",
+      "ini": 28.41,
+      "fim": 29.25
+    },
+    {
+      "texto": "e",
+      "ini": 29.26,
+      "fim": 29.41
+    },
+    {
+      "texto": "há",
+      "ini": 29.42,
+      "fim": 29.48
+    },
+    {
+      "texto": "quanto",
+      "ini": 29.49,
+      "fim": 29.79
+    },
+    {
+      "texto": "tempo",
+      "ini": 29.8,
+      "fim": 30.09
+    },
+    {
+      "texto": "alguém",
+      "ini": 30.1,
+      "fim": 30.29
+    },
+    {
+      "texto": "confirmou.",
+      "ini": 30.3,
+      "fim": 30.885
+    },
+    {
+      "texto": "Siga",
+      "ini": 31.285,
+      "fim": 31.57
+    },
+    {
+      "texto": "pra",
+      "ini": 31.58,
+      "fim": 31.67
+    },
+    {
+      "texto": "acompanhar",
+      "ini": 31.68,
+      "fim": 32.1
+    },
+    {
+      "texto": "a",
+      "ini": 32.11,
+      "fim": 32.16
+    },
+    {
+      "texto": "construção.",
+      "ini": 32.17,
+      "fim": 32.765
+    }
+  ]
+}

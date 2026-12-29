@@ -1,0 +1,569 @@
+{
+ "origem": "_motor/alinhar.py (pausas + DTW com a voz do Windows)",
+ "words": [
+  {
+   "text": "Bateria",
+   "type": "word",
+   "start": 0.17,
+   "end": 0.48
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 0.49,
+   "end": 0.59
+  },
+  {
+   "text": "fim,",
+   "type": "word",
+   "start": 0.6,
+   "end": 0.95
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 0.96,
+   "end": 1.01
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 1.02,
+   "end": 1.06
+  },
+  {
+   "text": "carregador",
+   "type": "word",
+   "start": 1.07,
+   "end": 1.52
+  },
+  {
+   "text": "da",
+   "type": "word",
+   "start": 1.53,
+   "end": 1.57
+  },
+  {
+   "text": "estrada",
+   "type": "word",
+   "start": 1.58,
+   "end": 1.94
+  },
+  {
+   "text": "tá",
+   "type": "word",
+   "start": 1.95,
+   "end": 2.03
+  },
+  {
+   "text": "apagado.",
+   "type": "word",
+   "start": 2.04,
+   "end": 2.515
+  },
+  {
+   "text": "Três",
+   "type": "word",
+   "start": 3.06,
+   "end": 3.31
+  },
+  {
+   "text": "jeitos",
+   "type": "word",
+   "start": 3.32,
+   "end": 3.59
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 3.6,
+   "end": 3.69
+  },
+  {
+   "text": "não",
+   "type": "word",
+   "start": 3.7,
+   "end": 3.79
+  },
+  {
+   "text": "ficar",
+   "type": "word",
+   "start": 3.8,
+   "end": 4.02
+  },
+  {
+   "text": "na",
+   "type": "word",
+   "start": 4.03,
+   "end": 4.11
+  },
+  {
+   "text": "mão.",
+   "type": "word",
+   "start": 4.12,
+   "end": 4.355
+  },
+  {
+   "text": "Um:",
+   "type": "word",
+   "start": 4.57,
+   "end": 4.775
+  },
+  {
+   "text": "para",
+   "type": "word",
+   "start": 5.07,
+   "end": 5.26
+  },
+  {
+   "text": "antes",
+   "type": "word",
+   "start": 5.27,
+   "end": 5.48
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 5.49,
+   "end": 5.57
+  },
+  {
+   "text": "precisar.",
+   "type": "word",
+   "start": 5.58,
+   "end": 6.075
+  },
+  {
+   "text": "Com",
+   "type": "word",
+   "start": 6.53,
+   "end": 6.57
+  },
+  {
+   "text": "bateria",
+   "type": "word",
+   "start": 6.58,
+   "end": 6.92
+  },
+  {
+   "text": "sobrando,",
+   "type": "word",
+   "start": 6.93,
+   "end": 7.53
+  },
+  {
+   "text": "carregador",
+   "type": "word",
+   "start": 7.54,
+   "end": 8.02
+  },
+  {
+   "text": "quebrado",
+   "type": "word",
+   "start": 8.03,
+   "end": 8.4
+  },
+  {
+   "text": "vira",
+   "type": "word",
+   "start": 8.41,
+   "end": 8.56
+  },
+  {
+   "text": "só",
+   "type": "word",
+   "start": 8.57,
+   "end": 8.7
+  },
+  {
+   "text": "um",
+   "type": "word",
+   "start": 8.71,
+   "end": 8.75
+  },
+  {
+   "text": "desvio.",
+   "type": "word",
+   "start": 8.76,
+   "end": 9.195
+  },
+  {
+   "text": "Dois:",
+   "type": "word",
+   "start": 9.72,
+   "end": 10.075
+  },
+  {
+   "text": "já",
+   "type": "word",
+   "start": 10.25,
+   "end": 10.4
+  },
+  {
+   "text": "sai",
+   "type": "word",
+   "start": 10.41,
+   "end": 10.61
+  },
+  {
+   "text": "com",
+   "type": "word",
+   "start": 10.62,
+   "end": 10.69
+  },
+  {
+   "text": "uma",
+   "type": "word",
+   "start": 10.7,
+   "end": 10.83
+  },
+  {
+   "text": "segunda",
+   "type": "word",
+   "start": 10.84,
+   "end": 11.12
+  },
+  {
+   "text": "parada",
+   "type": "word",
+   "start": 11.13,
+   "end": 11.43
+  },
+  {
+   "text": "marcada.",
+   "type": "word",
+   "start": 11.44,
+   "end": 11.895
+  },
+  {
+   "text": "E",
+   "type": "word",
+   "start": 12.25,
+   "end": 12.33
+  },
+  {
+   "text": "guarda",
+   "type": "word",
+   "start": 12.34,
+   "end": 12.61
+  },
+  {
+   "text": "bateria",
+   "type": "word",
+   "start": 12.62,
+   "end": 12.96
+  },
+  {
+   "text": "pra",
+   "type": "word",
+   "start": 12.97,
+   "end": 13.06
+  },
+  {
+   "text": "chegar",
+   "type": "word",
+   "start": 13.07,
+   "end": 13.33
+  },
+  {
+   "text": "nela.",
+   "type": "word",
+   "start": 13.34,
+   "end": 13.605
+  },
+  {
+   "text": "Três:",
+   "type": "word",
+   "start": 14.07,
+   "end": 14.395
+  },
+  {
+   "text": "antes",
+   "type": "word",
+   "start": 14.65,
+   "end": 14.92
+  },
+  {
+   "text": "de",
+   "type": "word",
+   "start": 14.93,
+   "end": 15.11
+  },
+  {
+   "text": "ir,",
+   "type": "word",
+   "start": 15.12,
+   "end": 15.45
+  },
+  {
+   "text": "vê",
+   "type": "word",
+   "start": 15.46,
+   "end": 15.57
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 15.58,
+   "end": 15.62
+  },
+  {
+   "text": "que",
+   "type": "word",
+   "start": 15.63,
+   "end": 15.75
+  },
+  {
+   "text": "outros",
+   "type": "word",
+   "start": 15.76,
+   "end": 16.01
+  },
+  {
+   "text": "motoristas",
+   "type": "word",
+   "start": 16.02,
+   "end": 16.45
+  },
+  {
+   "text": "contaram",
+   "type": "word",
+   "start": 16.46,
+   "end": 16.82
+  },
+  {
+   "text": "do",
+   "type": "word",
+   "start": 16.83,
+   "end": 16.91
+  },
+  {
+   "text": "posto.",
+   "type": "word",
+   "start": 16.92,
+   "end": 17.275
+  },
+  {
+   "text": "Quanto",
+   "type": "word",
+   "start": 17.54,
+   "end": 17.72
+  },
+  {
+   "text": "mais",
+   "type": "word",
+   "start": 17.73,
+   "end": 17.87
+  },
+  {
+   "text": "recente,",
+   "type": "word",
+   "start": 17.88,
+   "end": 18.28
+  },
+  {
+   "text": "melhor.",
+   "type": "word",
+   "start": 18.29,
+   "end": 18.595
+  },
+  {
+   "text": "Já",
+   "type": "word",
+   "start": 19.16,
+   "end": 19.26
+  },
+  {
+   "text": "tá",
+   "type": "word",
+   "start": 19.27,
+   "end": 19.38
+  },
+  {
+   "text": "no",
+   "type": "word",
+   "start": 19.39,
+   "end": 19.46
+  },
+  {
+   "text": "aperto?",
+   "type": "word",
+   "start": 19.47,
+   "end": 19.865
+  },
+  {
+   "text": "Vai",
+   "type": "word",
+   "start": 20.04,
+   "end": 20.19
+  },
+  {
+   "text": "mais",
+   "type": "word",
+   "start": 20.2,
+   "end": 20.36
+  },
+  {
+   "text": "devagar,",
+   "type": "word",
+   "start": 20.37,
+   "end": 20.95
+  },
+  {
+   "text": "com",
+   "type": "word",
+   "start": 20.96,
+   "end": 21.13
+  },
+  {
+   "text": "segurança.",
+   "type": "word",
+   "start": 21.14,
+   "end": 21.685
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 21.92,
+   "end": 21.96
+  },
+  {
+   "text": "carro",
+   "type": "word",
+   "start": 21.97,
+   "end": 22.2
+  },
+  {
+   "text": "gasta",
+   "type": "word",
+   "start": 22.21,
+   "end": 22.46
+  },
+  {
+   "text": "menos.",
+   "type": "word",
+   "start": 22.47,
+   "end": 22.835
+  },
+  {
+   "text": "O",
+   "type": "word",
+   "start": 23.3,
+   "end": 23.36
+  },
+  {
+   "text": "Mapere",
+   "type": "word",
+   "start": 23.37,
+   "end": 23.7
+  },
+  {
+   "text": "vai",
+   "type": "word",
+   "start": 23.71,
+   "end": 23.81
+  },
+  {
+   "text": "mostrar",
+   "type": "word",
+   "start": 23.82,
+   "end": 24.15
+  },
+  {
+   "text": "se",
+   "type": "word",
+   "start": 24.16,
+   "end": 24.22
+  },
+  {
+   "text": "o",
+   "type": "word",
+   "start": 24.23,
+   "end": 24.27
+  },
+  {
+   "text": "posto",
+   "type": "word",
+   "start": 24.28,
+   "end": 24.53
+  },
+  {
+   "text": "tá",
+   "type": "word",
+   "start": 24.54,
+   "end": 24.66
+  },
+  {
+   "text": "funcionando",
+   "type": "word",
+   "start": 24.67,
+   "end": 25.26
+  },
+  {
+   "text": "e",
+   "type": "word",
+   "start": 25.27,
+   "end": 25.38
+  },
+  {
+   "text": "há",
+   "type": "word",
+   "start": 25.39,
+   "end": 25.44
+  },
+  {
+   "text": "quanto",
+   "type": "word",
+   "start": 25.45,
+   "end": 25.67
+  },
+  {
+   "text": "tempo",
+   "type": "word",
+   "start": 25.68,
+   "end": 25.92
+  },
+  {
+   "text": "alguém",
+   "type": "word",
+   "start": 25.93,
+   "end": 26.1
+  },
+  {
+   "text": "confirmou.",
+   "type": "word",
+   "start": 26.11,
+   "end": 26.595
+  },
+  {
+   "text": "Siga",
+   "type": "word",
+   "start": 26.89,
+   "end": 27.14
+  },
+  {
+   "text": "pra",
+   "type": "word",
+   "start": 27.15,
+   "end": 27.25
+  },
+  {
+   "text": "acompanhar",
+   "type": "word",
+   "start": 27.26,
+   "end": 27.62
+  },
+  {
+   "text": "a",
+   "type": "word",
+   "start": 27.63,
+   "end": 27.67
+  },
+  {
+   "text": "construção.",
+   "type": "word",
+   "start": 27.68,
+   "end": 28.215
+  }
+ ]
+}

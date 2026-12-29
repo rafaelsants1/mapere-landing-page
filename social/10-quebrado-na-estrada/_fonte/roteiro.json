@@ -1,0 +1,148 @@
+{
+  "video": "10",
+  "titulo": [
+    "Carregador quebrado",
+    "na estrada?"
+  ],
+  "saida": "mapere-quebrado-na-estrada.mp4",
+  "voz": {
+    "voice_id": "Charon",
+    "nome": "Charon (Gemini), tom direto",
+    "modelo": "gemini-speak"
+  },
+  "entrada": 0.2,
+  "sobra": 1,
+  "capitulos": [
+    {
+      "nome": "Pare antes",
+      "linha": 3
+    },
+    {
+      "nome": "Marque a segunda",
+      "linha": 4
+    },
+    {
+      "nome": "Veja os relatos",
+      "linha": 5
+    }
+  ],
+  "linhas": [
+    {
+      "fala": "Bateria no fim, e o carregador da estrada tá apagado. {0.2}",
+      "tela": "Bateria no fim, | e o carregador | da estrada | tá apagado."
+    },
+    {
+      "fala": "Três jeitos de não ficar na mão. {0.4}",
+      "tela": "{3|três} jeitos de | não ficar na mão."
+    },
+    {
+      "fala": "Um: para antes de precisar. Com bateria sobrando, carregador quebrado vira só um desvio. {0.4}",
+      "tela": "{1:|um} para antes | de precisar. | Com bateria | sobrando, | carregador quebrado | vira só um desvio."
+    },
+    {
+      "fala": "Dois: já sai com uma segunda parada marcada. E guarda bateria pra chegar nela. {0.4}",
+      "tela": "{2:|dois} já sai | com uma segunda | parada marcada. | E guarda bateria | pra chegar nela."
+    },
+    {
+      "fala": "Três: antes de ir, vê o que outros motoristas contaram do posto. Quanto mais recente, melhor. {0.4}",
+      "tela": "{3:|três} antes de ir, | vê o que outros | motoristas contaram | do posto. | Quanto mais recente, | melhor."
+    },
+    {
+      "fala": "Já tá no aperto? Vai mais devagar, com segurança. {0.35} O carro gasta menos. {0.4}",
+      "tela": "Já tá no aperto? | Vai mais devagar, | com segurança. | O carro gasta menos."
+    },
+    {
+      "fala": "O Mapere vai mostrar se o posto tá funcionando e há quanto tempo alguém confirmou. {0.4}",
+      "tela": "O Mapere vai mostrar | se o posto tá | funcionando | e há quanto tempo | alguém confirmou."
+    },
+    {
+      "fala": "Siga pra acompanhar a construção.",
+      "tela": "Siga pra acompanhar a construção."
+    }
+  ],
+  "marcas": {
+    "bateria": "1:bateria",
+    "carregador": "1:carregador",
+    "estrada": "1:estrada",
+    "apagado": "1:apagado",
+    "jeitos": "2:jeitos",
+    "mao": "2:mão",
+    "precisar": "3:precisar",
+    "sobrando": "3:sobrando",
+    "quebrado": "3:quebrado",
+    "desvio": "3:desvio",
+    "segunda": "4:segunda",
+    "marcada": "4:marcada",
+    "guarda": "4:guarda",
+    "chegar": "4:chegar",
+    "ve": "5:vê",
+    "outros": "5:outros",
+    "contaram": "5:contaram",
+    "recente": "5:recente",
+    "melhor": "5:melhor",
+    "aperto": "6:aperto",
+    "devagar": "6:devagar",
+    "gasta": "6:gasta",
+    "mapere": "7:mapere",
+    "funcionando": "7:funcionando",
+    "tempo": "7:tempo",
+    "confirmou": "7:confirmou"
+  },
+  "previa": [
+    {
+      "nome": "1-chega",
+      "t": 0.4
+    },
+    {
+      "nome": "2-apagado",
+      "t": "apagado+0.5"
+    },
+    {
+      "nome": "3-tres",
+      "t": "L2fim"
+    },
+    {
+      "nome": "4-para-antes",
+      "t": "precisar"
+    },
+    {
+      "nome": "5-quebrado",
+      "t": "quebrado+0.6"
+    },
+    {
+      "nome": "6-segunda",
+      "t": "marcada"
+    },
+    {
+      "nome": "7-guarda",
+      "t": "chegar"
+    },
+    {
+      "nome": "8-relatos",
+      "t": "contaram"
+    },
+    {
+      "nome": "9-recente",
+      "t": "melhor"
+    },
+    {
+      "nome": "10-aperto",
+      "t": "aperto"
+    },
+    {
+      "nome": "11-devagar",
+      "t": "gasta+0.3"
+    },
+    {
+      "nome": "12-funcionando",
+      "t": "tempo+0.3"
+    },
+    {
+      "nome": "13-logo",
+      "t": "fimFala+0.4"
+    }
+  ],
+  "capa": {
+    "t": "apagado+0.7"
+  }
+}
